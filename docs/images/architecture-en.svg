@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="990" viewBox="0 0 1260 990">
+<defs>
+  <marker id="arG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2c6b4c"/></marker>
+  <marker id="arA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9a6220"/></marker>
+  <marker id="arS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#34596e"/></marker>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.85" fill="#cfcaba" opacity="0.55"/></pattern>
+</defs>
+<rect width="1260" height="990" fill="#f6f4ec"/>
+<rect width="1260" height="990" fill="url(#dots)"/>
+
+<rect x="48" y="30" width="12" height="12" fill="#2c6b4c"/>
+<rect x="64" y="30" width="12" height="12" fill="none" stroke="#2c6b4c" stroke-width="1.5"/>
+<text x="88" y="59" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="25" fill="#1b241f" font-weight="700">PLAYOPS · SLG Agent Architecture</text>
+<text x="88" y="83" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#43524a">Local-first dual-engine Android SLG architecture: Modular Workbench · Multi-Task YOLO · Vision Agent</text>
+<text x="1212" y="49" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.5" fill="#2c6b4c" font-weight="700" text-anchor="end" letter-spacing="1.5">ARCHITECTURE  v0.2.0</text>
+<text x="1212" y="67" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#67766d" text-anchor="end">Python 3.11+ · FastAPI · SQLite WAL · ONNX Runtime</text>
+<text x="1212" y="85" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="9.5" fill="#67766d" text-anchor="end">Solid = Runtime flow · Dashed = Distillation &amp; replay</text>
+<line x1="48" y1="102" x2="1212" y2="102" stroke="#1b241f" stroke-width="1.2"/>
+
+<text x="48" y="128" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.2" fill="#2c6b4c" font-weight="700" letter-spacing="1.2">01</text><text x="72" y="128" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="11.2" fill="#1b241f" font-weight="700">ENTRY &amp; WORKBENCH UI</text>
+<rect x="48" y="138" width="360" height="122" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="48" y="138" width="3.5" height="122" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="63" y="161" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">Single-Page Local Workbench</text>
+<text x="396" y="160" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#2c6b4c" font-weight="600" text-anchor="end">static/index.html</text>
+<text x="63" y="181.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">5 Views: Console / Tasks / Adapters / Plugins / Knowledge</text>
+<text x="63" y="197.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Live stream: WebCodecs H.264 first, MJPEG fallback</text>
+<text x="63" y="214.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Left: Deterministic Task HUD · Right: VLM Game Assistant</text>
+<text x="63" y="230.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Region overlays (A11y / YOLO / Panel) for human audit</text>
+<rect x="430" y="138" width="490" height="122" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="430" y="138" width="3.5" height="122" rx="1.5" fill="#34596e" opacity="0.92"/>
+<text x="445" y="161" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">Modular FastAPI Local Gateway (127.0.0.1)</text>
+<text x="908" y="160" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#34596e" font-weight="600" text-anchor="end">web.py + routes/</text>
+<text x="445" y="181.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">web.py security shell: Local Host + Origin + X-Playops-Token</text>
+<text x="445" y="197.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">routes/devices.py · ADB, Wireless, Emulators, PlayOps Link</text>
+<text x="445" y="214.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">routes/sessions.py · Session Runner, H.264/MJPEG, APK/XAPK</text>
+<text x="445" y="230.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">routes/agent.py + adapters.py · Agent chat, progress, task CRUD</text>
+<rect x="942" y="138" width="270" height="122" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="942" y="138" width="3.5" height="122" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="957" y="161" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">CLI &amp; One-Click Launch</text>
+<text x="1200" y="160" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#2c6b4c" font-weight="600" text-anchor="end">cli.py</text>
+<text x="957" y="181.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">PlayOps.app / launch_workbench.py</text>
+<text x="957" y="197.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">slg-agent validate / plan / run</text>
+<text x="957" y="214.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">slg-agent serve / status / resolve</text>
+<text x="957" y="230.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">JSON stdout + exit codes 0/1/2/130</text>
+<line x1="408" y1="199" x2="428" y2="199" stroke="#2c6b4c" stroke-width="1.6" marker-end="url(#arG)"/>
+<line x1="675" y1="260" x2="675" y2="294" stroke="#2c6b4c" stroke-width="1.6" marker-end="url(#arG)"/>
+<line x1="1077" y1="260" x2="1077" y2="294" stroke="#2c6b4c" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arG)"/>
+<text x="48" y="288" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.2" fill="#2c6b4c" font-weight="700" letter-spacing="1.2">02</text><text x="72" y="288" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="11.2" fill="#1b241f" font-weight="700">ORCHESTRATION &amp; DOMAIN SERVICES</text>
+<rect x="48" y="298" width="286" height="118" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="48" y="298" width="3.5" height="118" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="63" y="321" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">Platform &amp; Session</text>
+<text x="322" y="320" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#2c6b4c" font-weight="600" text-anchor="end">platform.py</text>
+<text x="63" y="341.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Per-device thread + unified state</text>
+<text x="63" y="357.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Shared FrameHub / H.264 VideoHub</text>
+<text x="63" y="374.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">SynchronizedDevice serializes I/O</text>
+<text x="63" y="390.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">APK / XAPK bundle &amp; OBB installer</text>
+<rect x="352" y="298" width="300" height="118" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="352" y="298" width="3.5" height="118" rx="1.5" fill="#9a6220" opacity="0.92"/>
+<text x="367" y="321" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">AdapterService (Multi-Task)</text>
+<text x="640" y="320" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#9a6220" font-weight="600" text-anchor="end">adapter_service.py</text>
+<text x="367" y="341.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">1 Game = 1 Adapter yolo.&lt;package&gt;</text>
+<text x="367" y="357.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Auto capture → label → train → replay</text>
+<text x="367" y="374.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Incremental merge &amp; revision bump</text>
+<text x="367" y="390.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Safe single-task DELETE with guards</text>
+<rect x="670" y="298" width="260" height="118" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="670" y="298" width="3.5" height="118" rx="1.5" fill="#34596e" opacity="0.92"/>
+<text x="685" y="321" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">ModelConfigManager</text>
+<text x="918" y="320" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#34596e" font-weight="600" text-anchor="end">model_config.py</text>
+<text x="685" y="341.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Single source of truth for models</text>
+<text x="685" y="357.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Main / Loop &amp; Progress Watchdogs</text>
+<text x="685" y="374.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Dedicated Task Planner override</text>
+<text x="685" y="390.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">0600 file perms · keys never returned</text>
+<rect x="948" y="298" width="264" height="118" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="948" y="298" width="3.5" height="118" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="963" y="321" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">ADB / Wireless / Plugins</text>
+<text x="1200" y="320" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#2c6b4c" font-weight="600" text-anchor="end">adb / emulator</text>
+<text x="963" y="341.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Bundled ADB 37.0.1 + SHA-256</text>
+<text x="963" y="357.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Wi-Fi pairing code via stdin only</text>
+<text x="963" y="374.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Multi-instance Android 15 AVDs</text>
+<text x="963" y="390.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Local OmniParser YOLOv8 detector</text>
+<line x1="330" y1="416" x2="330" y2="452" stroke="#2c6b4c" stroke-width="1.6" marker-end="url(#arG)"/>
+<line x1="900" y1="416" x2="900" y2="452" stroke="#34596e" stroke-width="1.6" marker-end="url(#arS)"/>
+<text x="48" y="446" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.2" fill="#2c6b4c" font-weight="700" letter-spacing="1.2">03</text><text x="72" y="446" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="11.2" fill="#1b241f" font-weight="700">DUAL EXECUTION ENGINES</text>
+<rect x="48" y="456" width="566" height="214" rx="8" fill="#eef4ec" stroke="#b8cbb4" stroke-width="1.2"/>
+<text x="64" y="480" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="13" fill="#1e4933" font-weight="700">LEFT ENGINE · Multi-Task Runner (Zero-LLM)</text>
+<text x="598" y="479" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#2c6b4c" text-anchor="end">config / vision / runner / store</text>
+<rect x="62" y="492" width="262" height="164" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="62" y="492" width="3.5" height="164" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="77" y="515" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">Schema=2 Manifest + Vision</text>
+<text x="77" y="535.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">manifest.json + verification.json</text>
+<text x="77" y="551.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Per-task detectors/&lt;task&gt;.onnx</text>
+<text x="77" y="568.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Namespaced &lt;task&gt;.&lt;label&gt; rules</text>
+<text x="77" y="584.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">all / any combinators + cycle check</text>
+<text x="77" y="601.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Cached ONNX per (frame, detector)</text>
+<text x="77" y="617.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">plan_tasks expands depends_on</text>
+<rect x="338" y="492" width="262" height="164" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="338" y="492" width="3.5" height="164" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="353" y="515" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">Runner + SQLite WAL Ledger</text>
+<text x="353" y="535.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">daily (TZ + reset_hour) / interval</text>
+<text x="353" y="551.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Device + account dual leases</text>
+<text x="353" y="568.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Check expect first; skip if satisfied</text>
+<text x="353" y="584.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Write pending → act → verify expect</text>
+<text x="353" y="601.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Unverified side-effect → attention</text>
+<text x="353" y="617.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Final state proof + screenshot audit</text>
+<rect x="646" y="456" width="566" height="214" rx="8" fill="#edf2f6" stroke="#b6c9d6" stroke-width="1.2"/>
+<text x="662" y="480" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="13" fill="#214256" font-weight="700">RIGHT ENGINE · Vision Assistant (VLM)</text>
+<text x="1196" y="479" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#34596e" text-anchor="end">autonomous / subagent / memory</text>
+<rect x="660" y="492" width="262" height="164" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="660" y="492" width="3.5" height="164" rx="1.5" fill="#34596e" opacity="0.92"/>
+<text x="675" y="515" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">AutonomousAgent + Subagent</text>
+<text x="675" y="535.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Dual modes: Goal Task / Free Explore</text>
+<text x="675" y="551.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">8 composable prompt/tool plugins</text>
+<text x="675" y="568.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">A11y + YOLO + panel target snapping</text>
+<text x="675" y="584.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">4-point in-box retry + red crosshair</text>
+<text x="675" y="601.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Loop Watchdog + 5m Progress summary</text>
+<text x="675" y="617.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Subagent delegation (narrowed risks)</text>
+<rect x="936" y="492" width="262" height="164" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="936" y="492" width="3.5" height="164" rx="1.5" fill="#34596e" opacity="0.92"/>
+<text x="951" y="515" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">AgentMemory + TaskJournal</text>
+<text x="951" y="535.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Per (game + account) agent.sqlite3</text>
+<text x="951" y="551.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Bigram FTS5 knowledge retrieval</text>
+<text x="951" y="568.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Screen navigation memory &amp; scripts</text>
+<text x="951" y="584.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Auto context compaction at 75% window</text>
+<text x="951" y="601.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Capture runs isolated from user journal</text>
+<text x="951" y="617.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Portable JSON memory export / import</text>
+<path d="M646 565 L616 565" stroke="#9a6220" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arA)"/>
+<rect x="598" y="534" width="66" height="22" rx="4" fill="#fbf2e3" stroke="#d8b589"/>
+<text x="631" y="549" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="9.5" fill="#8b5518" font-weight="700" text-anchor="middle">Distill</text>
+<line x1="470" y1="670" x2="470" y2="706" stroke="#2c6b4c" stroke-width="1.6" marker-end="url(#arG)"/>
+<line x1="900" y1="670" x2="900" y2="706" stroke="#34596e" stroke-width="1.6" marker-end="url(#arS)"/>
+<text x="48" y="700" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.2" fill="#2c6b4c" font-weight="700" letter-spacing="1.2">04</text><text x="72" y="700" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="11.2" fill="#1b241f" font-weight="700">DEVICE TRANSPORTS &amp; LOCAL STORAGE</text>
+<rect x="48.0" y="710" width="222" height="108" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="48.0" y="710" width="3.5" height="108" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="63.0" y="733" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">Android ADB</text>
+<text x="258.0" y="732" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#2c6b4c" font-weight="600" text-anchor="end">ADBDevice</text>
+<text x="63.0" y="753.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">USB / Wi-Fi debugging</text>
+<text x="63.0" y="769.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">scrcpy H.264 + A11y tree</text>
+<text x="63.0" y="786.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Wake lock + APK/XAPK</text>
+<rect x="283.5" y="710" width="222" height="108" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="283.5" y="710" width="3.5" height="108" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="298.5" y="733" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">PlayOps Link App</text>
+<text x="493.5" y="732" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#2c6b4c" font-weight="600" text-anchor="end">LanDevice</text>
+<text x="298.5" y="753.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Android LAN app (no ADB)</text>
+<text x="298.5" y="769.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">QR + 6-digit 1-time code</text>
+<text x="298.5" y="786.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">A11y gestures / accel swipe</text>
+<rect x="519.0" y="710" width="222" height="108" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="519.0" y="710" width="3.5" height="108" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="534.0" y="733" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">Emulators / iOS</text>
+<text x="729.0" y="732" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#2c6b4c" font-weight="600" text-anchor="end">Emulator</text>
+<text x="534.0" y="753.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Multi-AVD Android 15 power</text>
+<text x="534.0" y="769.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">gRPC input + clipboard</text>
+<text x="534.0" y="786.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">iOS Simulator (idb)</text>
+<rect x="754.5" y="710" width="222" height="108" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="754.5" y="710" width="3.5" height="108" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="769.5" y="733" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">IRONHAVEN Demo</text>
+<text x="964.5" y="732" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#2c6b4c" font-weight="600" text-anchor="end">DemoDevice</text>
+<text x="769.5" y="753.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Built-in interactive SLG sim</text>
+<text x="769.5" y="769.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Zero-device, zero-LLM demo</text>
+<text x="769.5" y="786.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">One-click state reset</text>
+<rect x="990.0" y="710" width="222" height="108" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="990.0" y="710" width="3.5" height="108" rx="1.5" fill="#9a6220" opacity="0.92"/>
+<text x="1005.0" y="733" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">Local Storage</text>
+<text x="1200.0" y="732" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#9a6220" font-weight="600" text-anchor="end">runtime/</text>
+<text x="1005.0" y="753.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">platform.json (0600 perms)</text>
+<text x="1005.0" y="769.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">state.sqlite3 / agents/*</text>
+<text x="1005.0" y="786.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">adapters/yolo.&lt;pkg&gt;/v&lt;N&gt;/</text>
+<text x="48" y="846" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.2" fill="#2c6b4c" font-weight="700" letter-spacing="1.2">05</text><text x="72" y="846" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="11.2" fill="#1b241f" font-weight="700">SAFETY INVARIANTS</text>
+<rect x="48" y="856" width="1164" height="96" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<text x="68" y="882" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.5" fill="#2c6b4c" font-weight="700">01</text>
+<text x="98" y="882" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="11" fill="#1b241f">Write pending before input; require post-action verification; stop in attention if uncertain</text>
+<text x="68" y="908" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.5" fill="#2c6b4c" font-weight="700">02</text>
+<text x="98" y="908" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="11" fill="#1b241f">Device + account dual leases; models emit strict JSON only — never shell or arbitrary code</text>
+<text x="68" y="934" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.5" fill="#2c6b4c" font-weight="700">03</text>
+<text x="98" y="934" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="11" fill="#1b241f">Payments, gacha, deletion &amp; passwords blocked; 127.0.0.1 bind only with Host/Origin/Token checks</text>
+<text x="48" y="974" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#67766d">src/slg_agent/ · web.py · routes/ · platform.py · adapter_service.py · model_config.py · runner.py · autonomous.py · agent_memory.py</text>
+</svg>

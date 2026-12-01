@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111312">
+  <title>PLAYOPS · 游戏工作台</title>
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/assets/wireless.css">
+  <link rel="stylesheet" href="/assets/android-plugin.css">
+  <link rel="stylesheet" href="/assets/agent.css">
+  <link rel="stylesheet" href="/assets/plugin-management.css">
+  <link rel="stylesheet" href="/assets/device-link.css">
+</head>
+<body data-view="dashboard">
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="#dashboard" aria-label="PLAYOPS 首页"><img src="/assets/mark.svg" alt=""><span>PLAYOPS<span class="brand-dot">®</span></span></a>
+    <div class="workspace-label">PLAYER WORKSPACE <span>01</span></div>
+    <nav aria-label="主导航">
+      <a href="#dashboard" data-nav="dashboard" aria-label="指挥工作台" title="指挥工作台" class="nav-link active"><i data-icon="dashboard"></i><span>指挥工作台</span><span class="nav-key">⌘ 1</span></a>
+      <a href="#tasks" data-nav="tasks" aria-label="任务编排" title="任务编排" class="nav-link"><i data-icon="layers"></i><span>任务编排</span></a>
+      <a href="#adapters" data-nav="adapters" aria-label="游戏适配器" title="游戏适配器" class="nav-link"><i data-icon="puzzle"></i><span>游戏适配器</span></a>
+      <a href="#plugins" data-nav="plugins" class="nav-link" aria-label="插件管理"><i data-icon="puzzle"></i><span>插件管理</span></a>
+      <a href="#knowledge" data-nav="knowledge" class="nav-link" aria-label="经验与知识"><i data-icon="layers"></i><span>经验与知识</span></a>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="engine-status"><span class="status-dot"></span><div>本地引擎<span id="engine-status">正在连接</span></div><i data-icon="activity"></i></div>
+      <button class="settings-button" id="settings-open" aria-label="工作台设置" title="工作台设置"><i data-icon="settings"></i><span>工作台设置</span><i data-icon="chevron-right"></i></button>
+      <div class="sidebar-version"><span>PLAYOPS LOCAL</span><span>v0.2.0</span></div>
+    </div>
+  </aside>
+
+  <div class="main-shell">
+    <header class="topbar">
+      <div class="breadcrumb"><span>工作空间</span><i data-icon="chevron-right"></i><strong id="breadcrumb-title">指挥工作台</strong></div>
+      <div class="topbar-right"><span class="local-badge"><span class="status-dot"></span>本地运行</span><span id="wall-clock" class="mono"></span><span class="topbar-divider"></span><div class="avatar">P</div><span class="player-name">指挥官</span></div>
+    </header>
+
+    <main>
+      <section class="page-heading"><div><div class="eyebrow" id="page-eyebrow">YOUR GAMES. UNDER CONTROL.</div><h1 id="page-title">指挥工作台<span class="heading-square"></span></h1><p id="page-subtitle">让日常自动完成，把时间留给策略。</p></div></section>
+
+      <div class="view active" data-view="dashboard">
+        <section id="empty-device-state" class="panel" hidden><div class="panel-content"><h2>尚未添加设备</h2><p>通过添加设备连接手机或创建内置安卓模拟器。</p><button type="button" class="button secondary" id="empty-device-add">添加设备</button></div></section>
+
+
+        <div class="dash-console">
+          <div class="console-col col-stage">
+            <section class="panel monitor-panel">
+              <div class="panel-heading monitor-toolbar">
+                <h2><i data-icon="monitor"></i><span class="monitor-title-text">实时画面</span></h2>
+                <div class="monitor-actions" role="toolbar" aria-label="画面与设备操作">
+                  <button type="button" class="device-pill" id="device-switch-open" aria-haspopup="dialog" aria-controls="device-switch-dialog" aria-describedby="device-pill-state" title="切换当前设备"><span class="status-dot" id="device-pill-dot" aria-hidden="true"></span><span class="device-pill-text"><b id="device-pill-name">演示环境</b></span><span id="device-pill-state" class="sr-only">空闲</span><i data-icon="chevron-right"></i></button>
+                  <button type="button" class="device-others" id="others-running" hidden title="查看正在运行的设备"></button>
+                  <button type="button" class="monitor-connect" id="device-center-open" aria-label="添加设备" title="添加设备"><i data-icon="device"></i><span>添加设备</span></button>
+                  <button type="button" class="icon-button" id="screenshot-button" aria-label="保存当前画面" title="保存当前画面"><i data-icon="camera"></i></button>
+                  <button type="button" class="icon-button" id="fullscreen-button" aria-label="全屏查看" title="全屏查看"><i data-icon="expand"></i></button>
+                </div>
+              </div>
+              <div class="monitor-stage" id="monitor-stage">
+                <div class="stage-grid"></div><div class="stage-corner top-left"></div><div class="stage-corner top-right"></div><div class="stage-corner bottom-left"></div><div class="stage-corner bottom-right"></div>
+                <div class="phone-frame"><div class="phone-camera"></div><img id="live-frame" alt="设备实时游戏画面"><canvas id="live-video" aria-label="设备低延迟实时视频" hidden></canvas><img id="region-frame" alt="操作前的候选区域识别截图" hidden><div id="region-overlay" class="region-overlay" hidden></div><div id="recognition-box" class="recognition-box" hidden><span>已识别</span></div><svg id="operation-trace" class="operation-trace" role="img" aria-label="最近一次设备操作" hidden></svg><div class="phone-home"></div></div>
+                <div class="hud" id="task-hud" data-open="false">
+                  <button type="button" class="hud-toggle" id="hud-toggle" aria-expanded="false" aria-controls="hud-body">
+                    <span class="status-dot"></span>
+                    <span class="hud-toggle-title">自动化任务</span>
+                    <b id="overview-complete">0 / 4</b>
+                    <span class="hud-state" id="overview-status">准备就绪</span>
+                    <i data-icon="chevron-right" class="hud-chevron"></i>
+                  </button>
+                  <div class="hud-body" id="hud-body" hidden>
+                    <div class="hud-head">
+                      <div class="hud-progress"><strong><span id="mission-done">00</span><span class="mission-divider"> / </span><span id="mission-total">04</span></strong><span class="tiny-label">TODAY'S TASKS</span></div>
+                      <div class="progress-ring" id="progress-ring"><span id="progress-percent">0%</span></div>
+                      <div class="hud-metric"><b id="overview-actions" class="mono">0</b><span class="tiny-label">已验证操作</span></div>
+                    </div>
+                    <div class="hud-tabs" role="tablist">
+                      <button type="button" class="hud-tab active" data-hud-tab="tasks" role="tab" aria-selected="true">任务</button>
+                      <button type="button" class="hud-tab" data-hud-tab="events" role="tab" aria-selected="false">执行动态 <span class="tag muted" id="event-count">0</span></button>
+                      <button type="button" class="hud-tab" data-hud-tab="history" role="tab" aria-selected="false">记录</button>
+                    </div>
+                    <button type="button" id="execution-alert" class="hud-alert" hidden><i data-icon="info"></i><span id="execution-alert-text"></span><b>处理</b></button>
+                    <div class="hud-pane" id="hud-pane-tasks" data-hud-pane="tasks">
+                      <div class="mission-progress"><span id="mission-progress-fill"></span></div>
+                      <div id="task-list" class="task-list"></div>
+                      <div class="mission-controls"><label class="toggle-label"><span><i data-icon="repeat"></i>周期定时托管<small>按任务周期自动执行</small></span><input id="schedule-toggle" type="checkbox" role="switch"><span class="toggle-switch"></span></label><button class="button primary full-width" id="run-button"><i data-icon="play"></i><span>启动所选任务</span><i data-icon="arrow-right"></i></button><button class="button danger full-width" id="stop-button" hidden><i data-icon="pause"></i><span>停止执行</span></button><div class="mission-note"><span class="status-dot"></span><span id="mission-note">等待指令 · 4 项任务已选择</span></div></div>
+                      <div id="planner-adapter-controls" class="hud-adapter" hidden><label for="planner-adapter">适配器</label><select id="planner-adapter"></select><button type="button" id="planner-adapter-apply">应用</button></div>
+                      <div class="hud-foot"><button type="button" class="text-link" id="select-all">全选任务</button><button type="button" class="text-link" data-hud-link="history">全部记录 ↗</button></div>
+                    </div>
+                    <div class="hud-pane" id="hud-pane-events" data-hud-pane="events" hidden>
+                      <div id="activity-feed" class="activity-feed"><div class="empty-activity"><span class="terminal-prompt">›</span><span>引擎已就绪。<small>任务操作与验证结果会在这里实时显示</small></span></div></div>
+                      <div class="hud-foot"><button type="button" class="text-link" data-hud-link="history">全部执行记录 ↗</button></div>
+                    </div>
+                    <div class="hud-pane" id="hud-pane-history" data-hud-pane="history" hidden>
+                      <div class="hud-history-head"><span class="tiny-label">任务执行记录</span><button type="button" class="text-link" id="export-history"><i data-icon="download"></i>导出 JSON</button></div>
+                      <div class="hud-history-table"><div class="table-wrap"><table><thead><tr><th>任务</th><th>调度区间</th><th>状态</th><th>执行次数</th><th>更新时间</th><th>操作</th></tr></thead><tbody id="history-table"></tbody></table></div></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="stream-overlay" id="stream-overlay"><i data-icon="wifi"></i><strong>正在连接画面</strong><span>等待设备返回截图</span></div>
+                <div class="stage-bottom-left"><span class="status-dot"></span><span id="capture-state">画面采集中</span></div><div class="stage-bottom-right" id="stage-dimensions">540 × 960</div>
+              </div>
+              <div class="stream-telemetry"><span><i data-icon="wifi"></i><span id="stream-fps">0.0</span> FPS</span><span><i data-icon="activity"></i><span id="stream-latency-label">采集</span> <b id="stream-latency">0</b> ms</span><span id="stream-transport">JPEG 实时回传</span><button type="button" class="text-link region-toggle" id="region-toggle" aria-pressed="true" title="在工作台画面上显示助手本次看到的无障碍节点和 YOLO 候选框（只用于人看，不参与决策）">识别框</button><label class="monitor-mode-label">监看<select id="monitor-mode" aria-label="监看方式"><option value="auto">实时视频优先</option><option value="screenshots">截图模式</option></select></label><span class="telemetry-right" id="stream-age">等待画面</span></div>
+              <details class="device-tools">
+                <summary><i data-icon="device"></i><span>设备操作</span><small>模拟器控制 · APK 安装</small></summary>
+                <div class="device-tools-body">
+                  <div id="simulator-controls" class="simulator-controls" hidden>
+                    <p>点击画面执行点击，拖动执行滑动。任务执行期间暂停手动输入。</p>
+                    <div class="simulator-control-buttons"><button class="button secondary" id="simulator-launch">启动游戏</button><button class="button secondary" id="simulator-back">返回</button><button class="button secondary" id="simulator-close">关闭模拟器会话</button></div>
+                    <form id="simulator-install"><label for="simulator-package-path">本机安装包路径</label><div class="simulator-install-row"><input id="simulator-package-path" required placeholder="Android: /path/game.apk · iOS: /path/Game.app"><button type="submit" class="button secondary">安装应用</button></div></form>
+                  </div>
+                  <div id="apk-dropzone" class="apk-dropzone" role="button" tabindex="0" aria-label="拖入或选择 APK、XAPK 安装">
+                    <strong>拖入 APK / XAPK 安装到当前设备</strong><span id="apk-target">请选择 Android 模拟器或 ADB 设备</span>
+                    <input id="apk-file" type="file" accept=".apk,.xapk,.apks,.apkm" hidden>
+                    <progress id="apk-progress" max="100" value="0" hidden></progress>
+                    <span id="apk-status" role="status">也可点击选择文件：APK 上限 2 GiB，XAPK 上限 4 GiB。XAPK 会自动解包并安装全部分包与资源。手机显示安装确认时，可在实时画面点击继续安装。</span>
+                  </div>
+                </div>
+              </details>
+            </section>
+          </div>
+
+          <div class="console-col col-assistant">
+            <section class="panel agent-chat-panel" aria-labelledby="agent-title">
+              <header class="chat-head">
+                <span class="chat-avatar"><i data-icon="sparkles"></i></span>
+                <div class="chat-identity"><span class="eyebrow">GAME ASSISTANT</span><h2 id="agent-title">游戏助手</h2><p id="agent-identity">IRONHAVEN 演示 · demo-workbench</p></div>
+                <div class="chat-head-actions" role="toolbar" aria-label="游戏助手设置"><button type="button" class="icon-button assistant-icon" id="agent-budget-open" title="单段预算" aria-label="单段预算" data-agent-dialog="agent-budget-dialog"><i data-icon="clock"></i></button><button type="button" class="icon-button assistant-icon" id="agent-permissions-open" title="操作权限" aria-label="操作权限" data-agent-dialog="agent-permissions-dialog"><i data-icon="shield"></i></button><button type="button" class="icon-button assistant-icon" id="agent-plugins-open" title="助手插件" aria-label="助手插件" data-agent-dialog="agent-plugins-dialog"><i data-icon="puzzle"></i></button><button type="button" class="icon-button assistant-icon" id="agent-identify" title="识别游戏" aria-label="识别游戏" ><i data-icon="crosshair"></i></button><button type="button" class="icon-button assistant-icon" id="agent-model-open" title="模型配置" aria-label="模型配置" ><i data-icon="settings"></i></button><button type="button" class="icon-button assistant-icon" id="agent-progress-open" title="目标进度与导航脚本" aria-label="目标进度与导航脚本"><i data-icon="layers"></i></button><span id="agent-model-state" class="sr-only">演示模式</span><a class="icon-button assistant-icon" href="#knowledge" title="经验库" aria-label="经验库"><i data-icon="book"></i></a><button type="button" class="icon-button assistant-icon" id="agent-clear-history" title="清空历史记录" aria-label="清空历史记录" disabled><i data-icon="trash"></i></button></div>
+              </header>
+              <div class="chat-memory-strip" aria-label="助手经验"><span class="mem-chip"><b id="mem-steps">0</b>条操作记录</span><span class="mem-chip"><b id="mem-docs">0</b>条知识</span><span class="mem-chip"><b id="mem-runs">0</b>次执行</span><span class="mem-note" id="mem-note">按游戏与账号保存</span></div>
+              <div class="chat-log" id="agent-chat-log" aria-live="polite" aria-label="游戏助手对话">
+                <div class="chat-empty"><span class="chat-empty-icon"><i data-icon="sparkles"></i></span><strong>游戏助手，随时待命</strong><p>告诉助手你想做什么。它会观察当前画面、执行操作，并按需记录经验证的可复用经验。</p><div class="chat-suggestions"><button type="button" data-goal="先观察当前主界面，记下可复用的入口与按钮">先观察主界面</button><button type="button" data-goal="帮我领取今日奖励并检查建造队列">领取今日奖励</button><button type="button" data-plan-tasks>规划今日任务</button></div></div>
+              </div>
+              <div id="agent-question-notice" class="agent-question-notice" hidden role="status"><div><strong>等待你的回答，设备操作已暂停</strong><p id="agent-question-prompt"></p></div><button type="button" class="button primary" id="agent-question-open">填写回答</button></div>
+              <form id="agent-form" class="chat-composer">
+                <div class="chat-composer-head"><select id="agent-mode" class="agent-mode-select" aria-label="助手运行模式"><option value="task">执行目标</option><option value="explore">自由探索</option></select><button type="button" class="text-link" id="adapter-generate-open">新增自动化任务</button><span id="agent-status" class="chat-status" role="status">尚未开始</span></div>
+                <div id="agent-screenshot-draft" class="agent-screenshot-draft" hidden>
+                  <img id="agent-screenshot-preview" alt="待发送截图"><span id="agent-screenshot-name"></span>
+                  <button type="button" class="icon-button" id="agent-screenshot-remove" aria-label="移除截图">×</button>
+                </div>
+                <div class="chat-input-row"><label class="sr-only" for="agent-goal">助手目标</label><textarea id="agent-goal" required rows="2" maxlength="2000" placeholder="例如：领取今日奖励，再检查建造队列"></textarea><button class="icon-button agent-screenshot-pick" type="button" id="agent-screenshot-pick" title="上传截图" aria-label="上传截图"><i data-icon="image"></i></button><input type="file" id="agent-screenshot-file" accept="image/png,image/jpeg,image/webp" hidden><button class="button primary" type="submit" id="agent-start">开始</button></div>
+                <div class="chat-actions" role="toolbar" aria-label="游戏助手操作"><button type="button" class="icon-button assistant-icon" id="agent-skill-plan" title="规划任务" aria-label="规划任务" ><i data-icon="layers"></i></button><button type="button" class="icon-button assistant-icon" id="agent-dryrun" title="仅观察" aria-label="仅观察" ><i data-icon="eye"></i></button><button type="button" class="icon-button assistant-icon" id="agent-resume" title="继续上次" aria-label="继续上次" ><i data-icon="repeat"></i></button><button type="button" class="icon-button assistant-icon" id="agent-pause" title="暂停" aria-label="暂停" hidden><i data-icon="pause"></i></button></div>
+                <div class="chat-footer"><p id="agent-detected-game" class="chat-detected">AI 根据设备画面自动识别游戏。</p><div id="agent-game-picker" class="agent-game-picker" hidden><span id="agent-game-picker-note">没有找到目标游戏，从已安装应用中选择：</span><select id="agent-game-select"></select><button type="button" id="agent-game-use" class="button secondary">使用此游戏</button></div></div>
+              </form>
+            </section>
+          </div>
+        </div>
+      </div>
+      <div class="view" data-view="tasks"><section class="panel"><div class="panel-heading"><h2><i data-icon="layers"></i>当前设备自动化任务</h2><div class="wireless-toolbar"><button type="button" class="button primary" id="tasks-generate-open">新增自动化任务</button><a href="#dashboard" class="text-link">返回工作台<i data-icon="arrow-up-right"></i></a></div></div><div class="table-wrap"><table><thead><tr><th>任务</th><th>执行周期</th><th>步骤</th><th>操作分类</th><th>状态</th><th>操作</th></tr></thead><tbody id="tasks-table"></tbody></table></div></section><div class="info-line"><i data-icon="info"></i>同一款游戏的自动化任务会自动聚合到该游戏的 YOLO 适配器中，可在指挥工作台一键执行或周期定时托管。</div></div>
+
+      <div class="view" data-view="adapters"><div class="section-heading"><h2>游戏适配器</h2><button type="button" class="button primary" id="adapter-generate-manage">新增自动化任务</button></div><div id="adapter-grid" class="adapter-grid"></div></div>
+
+      <div class="view plugins-page" data-view="plugins">
+        <section class="panel"><div class="panel-heading"><h2><i data-icon="puzzle"></i>助手插件</h2><button id="plugins-refresh" class="text-link">刷新</button></div><div class="agent-content"><div class="plugins-intro"><div><p>启用状态保存于本机，并用于后续新对话。运行中的对话保持原有插件配置。</p><small id="plugins-summary" role="status">正在加载插件</small></div><button id="plugins-save" type="button" class="button primary">保存启用配置</button></div><div id="plugins-catalog" class="plugins-catalog"></div></div></section>
+        <section class="panel knowledge-section"><div class="panel-heading"><h2><i data-icon="crosshair"></i>页面操作记忆</h2><span id="navigation-count" class="tag muted">0 条</span></div><div class="agent-content"><div class="navigation-toolbar"><label>游戏与账号<select id="navigation-agent"><option value="">选择游戏助手</option></select></label><button id="navigation-refresh" type="button" class="button secondary">刷新记录</button></div><p class="agent-caption">导航后由后续观察确认页面跳转，自动保存归一化坐标与前后截图。相似页面出现时提供定位参考；任务脚本逐步验证后复用。</p><div id="navigation-records" class="navigation-records">暂无页面操作记忆。启用插件后开始对话。</div></div></section>
+      </div>
+
+      <div class="view knowledge-library" data-view="knowledge">
+        <aside class="knowledge-directory" aria-labelledby="knowledge-directory-title">
+          <div class="knowledge-directory-heading">
+            <h2 id="knowledge-directory-title">游戏目录 <span id="knowledge-game-count"></span></h2>
+            <button id="knowledge-refresh" class="icon-button" type="button" title="刷新记录" aria-label="刷新记录"><i data-icon="refresh"></i></button>
+          </div>
+          <button id="knowledge-import" class="button secondary" type="button"><i data-icon="upload"></i>导入游戏记忆</button>
+          <input id="knowledge-import-file" type="file" accept=".json,application/json" hidden>
+          <div id="knowledge-games" class="knowledge-games"></div>
+        </aside>
+        <section class="knowledge-main" aria-labelledby="knowledge-game-title">
+          <p id="knowledge-status" class="knowledge-state" role="status">正在读取游戏档案</p>
+          <div id="knowledge-game-content" hidden>
+            <header class="knowledge-game-header">
+              <div>
+                <p id="knowledge-package" class="knowledge-package"></p>
+                <h2 id="knowledge-game-title"></h2>
+                <p id="knowledge-stats" class="knowledge-stats"></p>
+              </div>
+              <div class="knowledge-account"><label>账号<select id="knowledge-agent"></select></label>
+                <button id="knowledge-export" class="button secondary" type="button"><i data-icon="download"></i>导出当前账号记忆</button>
+              </div>
+            </header>
+            <div class="knowledge-views" role="group" aria-label="记录类型">
+              <button id="knowledge-experiences-tab" type="button" aria-controls="knowledge-experiences" aria-pressed="true"><i data-icon="book"></i>分类经验 <span id="knowledge-document-count"></span></button>
+              <button id="knowledge-operations-tab" type="button" aria-controls="knowledge-operations" aria-pressed="false"><i data-icon="clock"></i>操作记录 <span id="knowledge-step-count"></span></button>
+            </div>
+            <section id="knowledge-experiences" aria-labelledby="knowledge-experiences-tab">
+              <form id="knowledge-search-form" class="knowledge-search" role="search" aria-label="检索分类经验">
+                <input id="knowledge-query" type="search" aria-label="检索当前账号的经验" placeholder="检索当前账号的经验">
+                <button class="button secondary" type="submit">检索</button>
+                <button id="knowledge-clear-search" class="icon-button" type="button" title="清除检索" aria-label="清除检索" hidden><i data-icon="x"></i></button>
+              </form>
+              <p id="knowledge-results" class="knowledge-list-summary" role="status"></p>
+              <div id="knowledge-candidates"></div>
+            </section>
+            <section id="knowledge-operations" aria-labelledby="knowledge-operations-tab" hidden>
+              <p id="knowledge-steps-summary" class="knowledge-list-summary"></p>
+              <div id="agent-memory-steps"></div>
+            </section>
+          </div>
+        </section>
+      </div>
+
+
+      <footer class="page-footer"><span><span class="footer-mark">↗</span> PLAY MORE. REPEAT LESS.</span><span>任务执行与画面状态以设备返回结果为准</span></footer>
+    </main>
+  </div>
+</div>
+
+<dialog id="device-switch-dialog" aria-labelledby="device-switch-title"><div class="dialog-content">
+<div class="dialog-heading"><div><span class="eyebrow">CURRENT DEVICE</span><h2 id="device-switch-title">切换设备</h2></div><button type="button" class="icon-button close-dialog" aria-label="关闭"><i data-icon="x"></i></button></div>
+<p class="dialog-description">任务、助手、安装和实时画面都作用于“当前设备”。同一台手机的 USB、Wi-Fi、App 连接是这台设备的通道，切换通道不会换设备。</p>
+<label class="live-mode-switch" id="channel-switch" hidden><span>当前设备连接通道</span><select id="connection-select" aria-label="连接通道"></select></label>
+<div id="device-switch-list" class="device-switch-list"></div>
+<div class="device-switch-foot"><button type="button" class="button secondary" id="device-switch-add"><i data-icon="plus"></i>添加设备或通道</button><button type="button" class="button secondary" id="device-switch-manage"><i data-icon="settings"></i>设备管理</button></div>
+</div></dialog>
+<dialog id="device-center-dialog" aria-labelledby="device-center-title"><div class="dialog-content device-center-dialog-content">
+<div class="device-connection-heading"><h2 id="device-center-title">设备连接</h2><div class="wireless-toolbar" role="group" aria-label="连接与扫描">
+<div class="device-connect-options">
+<button type="button" class="text-link device-inline" id="builtin-simulator-open" aria-haspopup="dialog" aria-controls="builtin-simulator-dialog"><i data-icon="plus"></i>创建安卓模拟器</button>
+<button type="button" class="text-link device-inline connect-trigger"><i data-icon="device"></i>ADB 连接</button>
+<button type="button" class="text-link device-inline wireless-trigger"><i data-icon="wifi"></i>Wi-Fi 连接</button>
+<button type="button" class="text-link device-inline device-link-trigger"><i data-icon="link"></i>App 连接</button>
+</div><div class="device-scan-actions">
+<button type="button" class="icon-button" id="refresh-devices" title="扫描 ADB 设备" aria-label="扫描 ADB 设备"><i data-icon="refresh"></i></button>
+<button type="button" class="icon-button" id="refresh-simulators" title="扫描本机模拟器" aria-label="扫描本机模拟器"><i data-icon="monitor"></i></button>
+<button type="button" class="icon-button" id="android-plugin-open" title="模拟器插件" aria-label="模拟器插件"><i data-icon="puzzle"></i></button>
+</div></div><button type="button" class="icon-button close-dialog" aria-label="关闭"><i data-icon="x"></i></button></div>
+<div id="device-center-error" class="form-error" role="alert"></div>
+<div id="devices-grid" class="devices-grid"></div>
+<section class="panel scan-panel" hidden><div class="panel-heading"><h2><i data-icon="monitor"></i>本机模拟器</h2></div><div id="simulator-results" class="scan-results">扫描 Android AVD 与 Xcode Simulator。</div></section><section class="panel scan-panel" hidden><div class="panel-heading"><h2><i data-icon="wifi"></i>发现的 Android 设备</h2></div><div id="device-scan-results" class="scan-results">点击“扫描 ADB 设备”以查看 USB、Wi-Fi 真机和模拟器。</div></section>
+</div></dialog>
+
+<dialog id="builtin-simulator-dialog" aria-labelledby="builtin-simulator-title"><form id="builtin-simulator-form" class="dialog-content">
+<div class="dialog-heading"><h2 id="builtin-simulator-title">创建安卓模拟器</h2><button type="button" class="icon-button close-dialog" aria-label="关闭"><i data-icon="x"></i></button></div>
+<p class="dialog-description">可创建多个独立实例。创建后保持关机，在设备卡片底部开机；关机后释放运行内存，磁盘数据保留。</p>
+<div class="form-row"><label>模拟器名称<input id="builtin-simulator-name" required maxlength="100" placeholder="安卓模拟器 1"></label><label>账号标签<input id="builtin-simulator-account" required maxlength="128" value="main"></label></div>
+<div id="builtin-simulator-error" class="form-error" role="alert"></div>
+<div class="device-dialog-actions"><button type="button" class="text-link device-inline close-dialog"><i data-icon="x"></i>取消</button><button class="text-link device-inline" type="submit"><i data-icon="plus"></i>创建模拟器</button></div>
+</form></dialog>
+
+<dialog id="app-update-dialog" aria-labelledby="app-update-title"><div class="dialog-content app-update-content">
+<div class="dialog-heading"><div><span class="eyebrow">APP UPDATE</span><h2 id="app-update-title">更新手机 App</h2></div><button type="button" class="icon-button close-dialog" aria-label="关闭"><i data-icon="x"></i></button></div>
+<p id="app-update-summary" class="dialog-description"></p>
+<div class="app-update-grid">
+<section class="app-update-option"><div class="app-update-icon"><i data-icon="wifi"></i></div><h3>Wi-Fi 自更新</h3><p>通过当前配对连接把新版本发送到手机，手机弹出安装确认。</p><button id="app-update-wifi" type="button" class="button primary">发送更新</button><small id="app-update-wifi-hint"></small></section>
+<section class="app-update-option"><div class="app-update-icon"><i data-icon="device"></i></div><h3>ADB 更新</h3><p>USB 连接手机并开启调试；安装时手机会弹出确认。</p><button id="app-update-scan" type="button" class="button secondary">扫描 ADB 设备</button><button id="app-update-adb-current" type="button" class="button secondary" hidden>安装到当前设备</button><div id="app-update-devices" class="app-update-devices"></div></section>
+<section class="app-update-option"><div class="app-update-icon"><i data-icon="download"></i></div><h3>手动安装</h3><p>下载 APK 到电脑后传到手机；旧版 App 首次升级可用此方式。</p><a id="app-update-download" class="button secondary" href="/api/client.apk" download>下载 APK</a></section>
+</div>
+<p id="app-update-status" class="app-update-status" role="status"></p>
+</div></dialog>
+<dialog id="connect-dialog"><form id="connect-form" class="dialog-content"><div class="dialog-heading"><div><span class="eyebrow">CONNECT YOUR DEVICE</span><h2>连接 Android 设备</h2></div><button type="button" class="icon-button close-dialog" aria-label="关闭"><i data-icon="x"></i></button></div><p class="dialog-description">通过 ADB 连接已开启 USB 调试的真机或模拟器。</p><button type="button" class="button secondary wireless-trigger" style="margin-bottom:10px"><i data-icon="wifi"></i>通过 Wi-Fi 配对或连接</button><button type="button" class="button secondary device-link-trigger" style="margin-bottom:16px"><i data-icon="device"></i>通过 App 连接（无需 ADB）</button><div id="connect-scan" class="inline-notice">正在扫描设备…</div><label>设备序列号<input name="serial" required list="adb-serials" placeholder="例如 emulator-5554"><datalist id="adb-serials"></datalist></label><label>游戏适配器<select name="adapter_id" id="connect-adapter" required></select></label><div class="form-row"><label>设备名称<input name="name" required placeholder="我的模拟器" maxlength="100"></label><label>账号标签<input name="account" required placeholder="main" maxlength="128"></label></div><div class="form-error" id="connect-error" role="alert"></div><button class="button primary full-width" type="submit"><i data-icon="link"></i>连接并查看画面</button></form></dialog>
+<dialog id="device-link-dialog"><div class="dialog-content">
+<div class="dialog-heading"><div><span class="eyebrow">PLAYOPS LINK</span><h2>通过 App 连接</h2></div><button type="button" class="icon-button close-dialog" aria-label="关闭"><i data-icon="x"></i></button></div>
+<p class="dialog-description">在手机上安装 PlayOps Link 并开启无障碍服务，然后用 App 扫下方二维码直接连接；也可以手动填写地址和配对码。手机与电脑需要处在同一局域网，不需要 ADB。</p>
+<div class="device-link-qr" hidden><img id="device-link-qr" alt="扫码连接二维码"><div><strong>手机扫码直接连接</strong><small>打开 App → 扫码连接，扫描这个二维码，地址、端口和配对码会自动填入。</small></div></div>
+<div class="device-link-pair">
+  <div class="device-link-code-block"><span class="tiny-label">配对码</span><strong id="device-link-code">------</strong><small id="device-link-expiry">正在生成…</small></div>
+  <div class="device-link-address-block"><span class="tiny-label">电脑地址</span><code id="device-link-address">—</code><small>手机与电脑需在同一 Wi-Fi / 局域网</small></div>
+</div>
+<div class="device-link-buttons"><button type="button" class="button secondary" id="device-link-refresh"><i data-icon="refresh"></i>生成新配对码</button><button type="button" class="button secondary" id="device-link-copy"><i data-icon="link"></i>复制地址</button></div>
+<p id="device-link-status" class="inline-notice">正在准备连接…</p>
+<div id="device-link-devices" class="device-link-devices"></div>
+<div id="device-link-session" class="device-link-session" hidden>
+  <h3>添加到工作台</h3>
+  <p class="device-link-session-name" id="device-link-session-name"></p>
+  <div class="form-row"><label>设备名称<input id="device-link-name" maxlength="100" placeholder="我的手机"></label><label>账号标签<input id="device-link-account" maxlength="128" value="main"></label></div>
+  <label>游戏适配器<select id="device-link-adapter"></select></label>
+  <div class="form-error" id="device-link-error" role="alert"></div>
+  <div class="dialog-actions"><button type="button" class="button secondary" id="device-link-session-cancel">取消</button><button type="button" class="button primary" id="device-link-session-add">添加并打开</button></div>
+</div>
+<p class="dialog-note">App 通过无障碍服务注入点击/滑动并截取画面；不提供 shell、静默安装、锁屏解锁。配对码 5 分钟内有效且只能使用一次。</p>
+</div></dialog>
+<dialog id="simulator-dialog"><form id="simulator-form" class="dialog-content"><div class="dialog-heading"><div><span class="eyebrow">LOCAL SIMULATOR</span><h2>启动模拟器</h2></div><button type="button" class="icon-button close-dialog" aria-label="关闭"><i data-icon="x"></i></button></div><input type="hidden" name="platform"><input type="hidden" name="identifier"><label>游戏适配器<select name="adapter_id" id="simulator-adapter" required></select></label><div class="form-row"><label>设备名称<input name="name" required maxlength="100"></label><label>账号标签<input name="account" required value="simulator" maxlength="128"></label></div><label class="simulator-readonly"><input type="checkbox" name="read_only">Android 只读实例，退出后不保留游戏内修改</label><div id="simulator-error" class="form-error" role="alert"></div><button class="button primary full-width" type="submit"><i data-icon="play"></i>启动并加入工作台</button></form></dialog>
+
+<dialog id="android-plugin-dialog" aria-labelledby="android-plugin-title"><div class="dialog-content wide-dialog">
+  <div class="dialog-heading"><div><span class="eyebrow">ANDROID EMULATOR PLUGIN</span><h2 id="android-plugin-title">安装 Android 模拟器插件</h2></div><button class="icon-button close-dialog" aria-label="关闭"><i data-icon="x"></i></button></div>
+  <p class="dialog-description">PlayOps 会在运行主机上下载并安装 Google Android 模拟器和 Android 15 系统镜像。</p>
+  <div id="android-plugin-status" class="inline-notice" role="status">正在检查插件状态…</div>
+  <progress id="android-plugin-progress" max="100" value="0" hidden></progress>
+  <div id="android-plugin-license-area"><p id="android-plugin-size"></p><details><summary>查看 Android SDK 许可条款</summary><pre id="android-plugin-license">正在获取官方许可条款…</pre></details>
+  <label class="plugin-license-check"><input type="checkbox" id="android-plugin-accept">我已阅读并接受上述 Android SDK 许可条款</label></div>
+  <button class="button primary full-width" id="android-plugin-install" type="button" disabled>下载并安装</button>
+  <div id="android-plugin-online-error" class="form-error" role="alert"></div>
+  <button id="android-plugin-catalog-retry" class="button secondary full-width" type="button" hidden>重试读取在线安装信息</button>
+  <details id="android-plugin-offline" class="plugin-offline">
+    <summary>上传离线安装包</summary>
+    <form id="android-plugin-offline-form">
+      <p class="dialog-description">选择已从 Google Android SDK 仓库下载的两个原始 ZIP 文件，上传后自动安装并创建虚拟设备。安装过程无需访问 Google 下载服务。</p>
+      <p id="android-plugin-offline-host" class="inline-notice">正在检查运行主机…</p>
+      <label>模拟器组件 ZIP（最多 2 GiB）<input id="android-plugin-emulator-file" type="file" name="emulator" accept=".zip,application/zip" required></label>
+      <label>Android 15 系统镜像 ZIP（最多 4 GiB）<input id="android-plugin-image-file" type="file" name="image" accept=".zip,application/zip" required></label>
+      <label class="plugin-license-check"><input id="android-plugin-offline-accept" type="checkbox" required>我已阅读并接受所上传 Android SDK 组件随附的许可条款</label>
+      <p class="dialog-description">请确认文件来源。离线安装会校验文件结构、主机架构及镜像版本，不提供 Google 仓库校验和验证。安装需要至少 12 GiB 可用空间，上传临时文件另占空间。</p>
+      <progress id="android-plugin-upload-progress" max="100" value="0" hidden></progress>
+      <div id="android-plugin-offline-status" role="status"></div>
+      <div id="android-plugin-offline-error" class="form-error" role="alert"></div>
+      <button id="android-plugin-import" class="button primary full-width" type="submit">上传并添加模拟器</button>
+    </form>
+  </details>
+  <button id="android-plugin-connect" class="button secondary full-width" type="button">连接已有安卓模拟器</button>
+  <button class="button primary full-width" id="android-plugin-launch" hidden>管理内置安卓模拟器</button>
+</div></dialog>
+
+<dialog id="agent-question-dialog" class="assistant-settings-dialog" aria-labelledby="agent-question-title" aria-describedby="agent-question-description"><div class="dialog-content"><div class="dialog-heading"><h2 id="agent-question-title">需要你的输入</h2><button type="button" class="icon-button close-dialog" aria-label="稍后回答">×</button></div><p id="agent-question-description" class="dialog-description">设备操作已暂停，提交回答后继续。关闭弹框会保留问题，助手仍会等待。</p><div id="agent-question-body"></div></div></dialog>
+<dialog id="agent-budget-dialog" class="assistant-settings-dialog" aria-labelledby="agent-budget-dialog-title"><div class="dialog-content"><div class="dialog-heading"><h2 id="agent-budget-dialog-title">单段预算</h2><button type="button" class="icon-button close-dialog" aria-label="关闭"><i data-icon="x"></i></button></div><p class="dialog-description">按目标持续托管；单段预算结束后保存进度并继续。设置用于后续启动，运行中的任务保持原有设置。</p><div class="agent-budget"><label>单段分钟<input form="agent-form" id="agent-minutes" type="number" min="0.1" max="60" step="0.1" value="5"></label><label>单段动作<input form="agent-form" id="agent-actions" type="number" min="1" max="200" value="40"></label><label>单段决策<input form="agent-form" id="agent-calls" type="number" min="1" max="250" value="40"></label></div><button type="button" class="button primary full-width close-dialog">完成</button></div></dialog>
+<dialog id="agent-permissions-dialog" class="assistant-settings-dialog" aria-labelledby="agent-permissions-dialog-title"><div class="dialog-content"><div class="dialog-heading"><h2 id="agent-permissions-dialog-title">操作权限</h2><button type="button" class="icon-button close-dialog" aria-label="关闭"><i data-icon="x"></i></button></div><p class="dialog-description">选择允许助手执行的操作分类。未授权的分类不会执行。</p><div class="risk-chips"><label class="risk-chip"><input type="checkbox" name="agent-risk" value="navigation" checked><span>界面导航</span></label><label class="risk-chip"><input type="checkbox" name="agent-risk" value="reward" checked><span>领取奖励</span></label><label class="risk-chip"><input type="checkbox" name="agent-risk" value="alliance_help" checked><span>联盟帮助</span></label><label class="risk-chip"><input type="checkbox" name="agent-risk" value="construction"><span>建造</span></label><label class="risk-chip"><input type="checkbox" name="agent-risk" value="training"><span>训练</span></label><label class="risk-chip"><input type="checkbox" name="agent-risk" value="gather"><span>采集</span></label><label class="risk-chip"><input type="checkbox" name="agent-risk" value="combat"><span>战斗</span></label></div><button type="button" class="button primary full-width close-dialog">完成</button></div></dialog>
+<dialog id="agent-plugins-dialog" class="assistant-settings-dialog" aria-labelledby="agent-plugins-dialog-title" aria-describedby="agent-plugins-dialog-description"><div class="dialog-content">
+  <div class="dialog-heading"><h2 id="agent-plugins-dialog-title">助手插件</h2><button type="button" class="icon-button close-dialog" aria-label="关闭"><i data-icon="x"></i></button></div>
+  <p id="agent-plugins-dialog-description" class="dialog-description">选择下次启动时可用的能力，运行中的任务保持原配置。</p>
+  <div class="plugin-picker"><div id="agent-plugin-list" class="plugin-list" role="group" aria-label="可用插件"></div></div>
+  <small class="plugin-hint">仅启用本次任务需要的能力。</small>
+  <div class="assistant-dialog-footer"><a class="text-link" href="#plugins" data-close-agent-dialog>管理全部插件</a><button type="button" class="button primary close-dialog">完成</button></div>
+</div></dialog>
+<dialog id="agent-evidence-dialog" aria-labelledby="agent-evidence-title">
+  <div class="dialog-content">
+    <div class="dialog-heading">
+      <h2 id="agent-evidence-title">操作截图</h2>
+      <button type="button" class="icon-button close-dialog" aria-label="关闭截图查看器" autofocus><i data-icon="x"></i></button>
+    </div>
+    <div class="agent-evidence-stage">
+      <p id="agent-evidence-status" role="status"></p>
+      <pre id="agent-model-input-text" hidden></pre>
+      <img id="agent-evidence-image" alt="" hidden>
+    </div>
+  </div>
+</dialog>
+<dialog id="agent-model-overview" aria-labelledby="agent-model-overview-title">
+  <div class="dialog-content">
+    <div class="dialog-heading"><h2 id="agent-model-overview-title">统一模型配置</h2><button type="button" class="icon-button close-dialog" aria-label="关闭"><i data-icon="x"></i></button></div>
+    <div class="model-role-list">
+      <button type="button" class="model-role-banner" id="model-banner-main" aria-haspopup="dialog">
+        <i class="model-role-icon" data-icon="sparkles"></i>
+        <span class="model-role-name"><strong>主模型</strong><small>游戏助手、游戏识别与适配器视觉识别</small></span>
+        <span class="model-role-value"><strong id="model-name-main">未配置</strong><small id="model-status-main"></small></span>
+        <i class="model-role-arrow" data-icon="arrow-up-right"></i>
+      </button>
+      <button type="button" class="model-role-banner" id="model-banner-loop_watchdog" aria-haspopup="dialog">
+        <i class="model-role-icon" data-icon="activity"></i>
+        <span class="model-role-name"><strong>停滞 watchdog</strong><small>停滞判断与等待检查</small></span>
+        <span class="model-role-value"><strong id="model-name-loop_watchdog">未配置</strong><small id="model-status-loop_watchdog"></small></span>
+        <i class="model-role-arrow" data-icon="arrow-up-right"></i>
+      </button>
+      <button type="button" class="model-role-banner" id="model-banner-progress_watchdog" aria-haspopup="dialog">
+        <i class="model-role-icon" data-icon="clock"></i>
+        <span class="model-role-name"><strong>进度 watchdog</strong><small>任务进度与操作总结</small></span>
+        <span class="model-role-value"><strong id="model-name-progress_watchdog">未配置</strong><small id="model-status-progress_watchdog"></small></span>
+        <i class="model-role-arrow" data-icon="arrow-up-right"></i>
+      </button>
+      <button type="button" class="model-role-banner" id="model-banner-task_planner" aria-haspopup="dialog">
+        <i class="model-role-icon" data-icon="layers"></i>
+        <span class="model-role-name"><strong>任务脚本规划模型</strong><small>从任务目录选择并编排脚本</small></span>
+        <span class="model-role-value"><strong id="model-name-task_planner">未配置</strong><small id="model-status-task_planner"></small></span>
+        <i class="model-role-arrow" data-icon="arrow-up-right"></i>
+      </button>
+    </div>
+  </div>
+</dialog>
+<dialog id="agent-model-dialog" aria-labelledby="agent-model-dialog-title">
+  <form id="agent-model-form" class="dialog-content">
+    <div class="dialog-heading"><h2 id="agent-model-dialog-title">主模型</h2><button type="button" class="icon-button close-dialog" aria-label="关闭设置"><i data-icon="x"></i></button></div>
+    <input type="hidden" id="agent-model-role" value="main">
+    <label id="agent-model-inherit-label" class="agent-inherit-label" hidden><input id="agent-model-inherit" type="checkbox" checked>继承主模型</label><label>API Base URL<input id="agent-model-base" type="url" required placeholder="https://provider.example/v1"></label><label>模型名称<input id="agent-model-name" required></label><label>API Key<input id="agent-model-key" type="password" autocomplete="new-password" placeholder="留空保留原 Key"></label><label>思考等级<select id="agent-model-reasoning-effort" aria-describedby="agent-model-reasoning-help"><option value="default">模型默认</option><option value="none">关闭（none）</option><option value="minimal">最低（minimal）</option><option value="low">低（low）</option><option value="medium">中（medium）</option><option value="high">高（high）</option><option value="xhigh">极高（xhigh）</option><option value="max">最高（max）</option></select><small id="agent-model-reasoning-help">模型默认不发送等级参数；可用档位由模型服务决定。保存后用于下次运行。</small></label><label>模型上下文长度<select id="agent-model-context-window" required aria-describedby="agent-model-context-help"><option value="1024">1K（1,024 tokens）</option><option value="2048">2K（2,048 tokens）</option><option value="4096">4K（4,096 tokens）</option><option value="8192">8K（8,192 tokens）</option><option value="16384">16K（16,384 tokens）</option><option value="32768" selected>32K（32,768 tokens）</option><option value="65536">64K（65,536 tokens）</option><option value="131072">128K（131,072 tokens）</option><option value="262144">256K（262,144 tokens）</option><option value="524288">512K（524,288 tokens）</option><option value="1000000">1M（1,000,000 tokens）</option></select><small id="agent-model-context-help">历史文本估算达到所选窗口的 75% 时压缩；保存后用于下次运行。</small></label><div id="agent-model-error" class="form-error" role="alert"></div><button class="button primary" type="submit">保存当前角色配置</button>
+  </form>
+</dialog>
+<dialog id="agent-progress-dialog" aria-labelledby="agent-progress-title"><div class="dialog-content wide-dialog"><div class="dialog-heading"><h2 id="agent-progress-title">目标进度与导航脚本</h2><button type="button" class="icon-button close-dialog" aria-label="关闭"><i data-icon="x"></i></button></div><p class="agent-caption">进度 watchdog 每 5 分钟整理一次；操作和耗时来自执行记录。定时等待及主模型请求期间仍可总结；等待用户输入时暂停总结。导航脚本逐步核对画面。</p><div class="progress-toolbar"><span id="agent-progress-updated" role="status">尚无报告</span><button type="button" id="agent-progress-refresh" class="text-link"><i data-icon="refresh"></i>刷新</button></div><p id="agent-progress-summary"></p><div id="agent-progress-tasks"></div><h3>可复用导航脚本</h3><div id="agent-progress-scripts"></div><p id="agent-progress-funnel" class="agent-caption"></p><div id="agent-progress-error" class="form-error" role="alert"></div></div></dialog>
+<dialog id="agent-resolve-dialog"><form id="agent-resolve-form" class="dialog-content"><div class="dialog-heading"><h2>核实未确认操作</h2><button type="button" class="icon-button close-dialog" aria-label="关闭">×</button></div><p class="agent-caption">核实设备操作是否已经发生。</p><div id="resolve-evidence" class="review-evidence"></div><label>核实结果<select id="resolve-outcome"><option value="confirmed">已确认操作发生</option><option value="not_applied">已确认操作未发生</option></select></label><label>核实人<input id="resolve-reviewer" required></label><label>说明<textarea id="resolve-reason" required rows="3"></textarea></label><div id="resolve-error" class="form-error"></div><button class="button primary">保存核实结果</button></form></dialog>
+
+<dialog id="settings-dialog"><div class="dialog-content"><div class="dialog-heading"><div><span class="eyebrow">WORKSPACE SETTINGS</span><h2>工作台设置</h2></div><button class="icon-button close-dialog" aria-label="关闭"><i data-icon="x"></i></button></div><section class="adb-settings" aria-labelledby="adb-runtime-title"><h3 id="adb-runtime-title" class="form-section-title"><i data-icon="device"></i>内置 ADB 运行时</h3><p class="dialog-description">随平台提供官方组件，自动选择当前系统版本，无需下载或配置路径。</p><div id="adb-runtime-status" class="inline-notice" role="status">正在检查内置组件…</div><button type="button" id="adb-runtime-retry" class="button secondary"><i data-icon="refresh"></i>重新检查组件</button></section></div></dialog>
+
+<dialog id="adapter-generation-dialog" aria-labelledby="adapter-generation-title">
+  <form class="dialog-content" id="adapter-generation-form">
+    <div class="dialog-heading"><h2 id="adapter-generation-title">新增自动化任务</h2><button type="button" class="icon-button close-dialog" aria-label="关闭"><i data-icon="x"></i></button></div>
+    <p id="adapter-generation-game"></p>
+    <label>任务目标（可选）<input id="adapter-generation-name" maxlength="120" placeholder="留空时自动查找每日任务入口；同游戏任务自动合并到一份适配器"></label>
+    <p id="adapter-generation-status" role="status"></p>
+    <button type="submit" class="button primary" id="adapter-generation-start">自动生成并启用</button>
+    <button type="button" class="button secondary" id="adapter-generation-stop" hidden>停止生成</button>
+    <button type="button" class="button secondary" id="adapter-generation-tasks" hidden>查看任务</button>
+  </form>
+</dialog>
+<dialog id="adapter-dialog"><div class="dialog-content wide-dialog"><div class="dialog-heading"><h2 id="adapter-dialog-title">适配器配置</h2><button class="icon-button close-dialog" aria-label="关闭"><i data-icon="x"></i></button></div><pre id="adapter-source"></pre><button id="adapter-source-delete" type="button" class="button danger" data-config-delete="adapter">删除配置</button></div></dialog>
+
+<dialog id="config-delete-dialog" aria-labelledby="config-delete-title"><form id="config-delete-form" class="dialog-content"><div class="dialog-heading"><h2 id="config-delete-title">删除配置</h2><button type="button" class="icon-button close-dialog" aria-label="关闭"><i data-icon="x"></i></button></div><p id="config-delete-description" class="dialog-description"></p><div id="config-delete-error" class="form-error" role="alert"></div><div class="config-delete-actions"><button type="button" class="button secondary close-dialog">取消</button><button id="config-delete-confirm" type="submit" class="button danger">确认删除</button></div></form></dialog>
+<dialog id="recover-dialog"><form id="recover-form" class="dialog-content"><div class="dialog-heading"><div><span class="eyebrow">OPERATION RECOVERY</span><h2>处理未确认任务</h2></div><button type="button" class="icon-button close-dialog" aria-label="关闭"><i data-icon="x"></i></button></div><p class="dialog-description" id="recover-description"></p><label>处理方式<select name="outcome"><option value="retry">重新验证原操作结果</option><option value="complete">已在游戏内确认完成</option><option value="failed">已确认未完成，允许重新执行</option></select></label><label>处理说明<textarea name="note" rows="3" placeholder="人工确认时请填写检查结果"></textarea></label><div class="form-error" id="recover-error" role="alert"></div><button type="submit" class="button primary full-width">保存处理结果<i data-icon="check"></i></button></form></dialog>
+
+
+
+<dialog id="wireless-dialog" aria-labelledby="wireless-title"><div class="dialog-content">
+<div class="dialog-heading"><div><span class="eyebrow">ANDROID WIRELESS DEBUGGING</span><h2 id="wireless-title">Wi-Fi 配对与连接</h2></div><button type="button" class="icon-button" id="wireless-close" aria-label="关闭无线连接"><i data-icon="x"></i></button></div>
+<p class="dialog-description">电脑和手机需处于可互通的局域网。在手机“开发者选项 → 无线调试”中开启此功能。</p>
+<div class="wireless-hint"><i data-icon="info"></i><p>配对端口与连接端口通常不同。配对完成后，请返回无线调试主页面查看连接地址。</p></div>
+<details id="wireless-pair-details" open><summary><span class="wireless-step-number">01</span>首次使用：输入配对码</summary><form id="wireless-pair-form"><p class="wireless-instruction">在手机点击“使用配对码配对设备”，保持该弹窗打开。</p><label>配对地址<input name="address" id="wireless-pair-address" required placeholder="192.168.1.20:37123" spellcheck="false" autocomplete="off" maxlength="150"></label><label>6 位 Wi-Fi 配对码<input name="code" id="wireless-code" type="password" inputmode="numeric" pattern="[0-9]{6}" minlength="6" maxlength="6" required autocomplete="off" placeholder="手机当前显示的 6 位数字"></label><button type="submit" class="button secondary full-width"><i data-icon="link"></i>配对设备</button><div class="wireless-result" id="wireless-pair-result" role="status" hidden></div></form></details>
+<section class="wireless-connect-section"><h3><span class="wireless-step-number">02</span>连接设备</h3><form id="wireless-connect-form"><p class="wireless-instruction">已配对设备可直接连接。填写无线调试主页面的“IP 地址和端口”。</p><label>连接地址<input name="address" id="wireless-connect-address" required placeholder="192.168.1.20:39567" autocomplete="off" spellcheck="false" maxlength="150"></label><button type="submit" class="button primary full-width"><i data-icon="wifi"></i>连接并验证设备</button><div class="wireless-result" id="wireless-connect-result" role="status" hidden></div></form><div class="wireless-connected-actions" id="wireless-connected-actions" hidden><button type="button" class="button primary" id="wireless-attach">添加到工作台<i data-icon="arrow-right"></i></button><button type="button" class="button secondary" id="wireless-disconnect">断开此连接</button></div></section>
+<details id="wireless-legacy"><summary>Android 10 及以下：通过 USB 启用 Wi-Fi</summary><form id="wireless-tcpip-form"><p class="wireless-instruction">先用 USB 连接手机并允许调试。此操作会重启设备 ADB 服务并在局域网开放指定调试端口，请仅在可信网络使用。</p><label>USB 设备序列号<input id="wireless-usb-serial" name="serial" required placeholder="已授权 USB 设备的序列号" maxlength="150"></label><label>TCP/IP 端口<input id="wireless-usb-port" name="port" type="number" min="1024" max="65535" value="5555" required></label><button type="submit" class="button secondary full-width">通过 USB 启用 TCP/IP</button><div class="wireless-result" id="wireless-tcpip-result" role="status" hidden></div></form></details><p class="wireless-footnote">Android 10 及以下需先通过 USB 启用 ADB TCP/IP，之后可在此连接。部分设备需要单独开启厂商的无线调试权限。断开连接保留配对授权；撤销授权请在手机上操作。</p></div></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="/assets/display.js" defer></script>
+<script src="/assets/app.js" defer></script>
+<script src="/assets/android-plugin.js" defer></script>
+<script src="/assets/managed-simulators.js" defer></script>
+<script src="/assets/live-video.js" defer></script>
+<script src="/assets/config-management.js" defer></script>
+<script src="/assets/agent-progress.js" defer></script>
+<script src="/assets/agent.js" defer></script>
+<script src="/assets/adapter-generation.js" defer></script>
+<script src="/assets/wireless.js" defer></script>
+<script src="/assets/device-link.js" defer></script>
+<script src="/assets/app-update.js" defer></script>
+</body>
+</html>

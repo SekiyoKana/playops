@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="760" viewBox="0 0 1220 760">
+<defs>
+  <marker id="arG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2c6b4c"/></marker>
+  <marker id="arA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9a6220"/></marker>
+  <marker id="arS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#34596e"/></marker>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.85" fill="#cfcaba" opacity="0.55"/></pattern>
+</defs>
+<rect width="1220" height="760" fill="#f6f4ec"/>
+<rect width="1220" height="760" fill="url(#dots)"/>
+
+<rect x="48" y="30" width="12" height="12" fill="#2c6b4c"/>
+<rect x="64" y="30" width="12" height="12" fill="none" stroke="#2c6b4c" stroke-width="1.5"/>
+<text x="88" y="59" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="25" fill="#1b241f" font-weight="700">PLAYOPS 游戏助手 · 运行时闭环</text>
+<text x="88" y="83" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#43524a">每轮只执行一个经校验的动作 · 候选吸附与框内校正 · 来源校验记忆即时入库</text>
+<text x="1172" y="49" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.5" fill="#2c6b4c" font-weight="700" text-anchor="end" letter-spacing="1.5">AGENT RUNTIME  v0.2.0</text>
+<text x="1172" y="67" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#67766d" text-anchor="end">autonomous.py · frame_utils.py · subagent.py</text>
+<text x="1172" y="85" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="9.5" fill="#67766d" text-anchor="end">绿 = 主循环 · 蓝 = 长期记忆与技能 · 琥珀 = 监控与恢复</text>
+<line x1="48" y1="102" x2="1172" y2="102" stroke="#1b241f" stroke-width="1.2"/>
+
+<rect x="104" y="128" width="636" height="58" rx="6" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="104" y="128" width="4" height="58" rx="2" fill="#2c6b4c"/>
+<text x="122" y="152" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="11.5" fill="#2c6b4c" font-weight="700">01</text>
+<text x="150" y="152" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.5" fill="#1b241f" font-weight="700">观察 Observe</text>
+<text x="122" y="172" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">截图 + dHash 去抖 + 等待画面稳定；必要时按窗口 75% 增量压缩历史上下文</text>
+<line x1="422" y1="186" x2="422" y2="200" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<rect x="104" y="202" width="636" height="58" rx="6" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="104" y="202" width="4" height="58" rx="2" fill="#2c6b4c"/>
+<text x="122" y="226" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="11.5" fill="#2c6b4c" font-weight="700">02</text>
+<text x="150" y="226" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.5" fill="#1b241f" font-weight="700">候选定位 Ground</text>
+<text x="122" y="246" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">合并无障碍节点（绿）、本地 OmniParser YOLOv8（蓝）与面板启发式（橙）标注 R1–Rn</text>
+<line x1="422" y1="260" x2="422" y2="274" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<rect x="104" y="276" width="636" height="58" rx="6" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="104" y="276" width="4" height="58" rx="2" fill="#2c6b4c"/>
+<text x="122" y="300" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="11.5" fill="#2c6b4c" font-weight="700">03</text>
+<text x="150" y="300" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.5" fill="#1b241f" font-weight="700">上下文与插件 Context</text>
+<text x="122" y="320" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">拼装目标、近期步骤、FTS5 检索知识、页面操作记忆、导航脚本与已启用的 8 个插件规则</text>
+<line x1="422" y1="334" x2="422" y2="348" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<rect x="104" y="350" width="636" height="58" rx="6" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="104" y="350" width="4" height="58" rx="2" fill="#2c6b4c"/>
+<text x="122" y="374" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="11.5" fill="#2c6b4c" font-weight="700">04</text>
+<text x="150" y="374" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.5" fill="#1b241f" font-weight="700">模型决策 Decide</text>
+<text x="122" y="394" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">视觉语言模型输出严格 JSON（单动作 / 技能调用 / 向用户提问 / 子任务委派 / 定时等待）</text>
+<line x1="422" y1="408" x2="422" y2="422" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<rect x="104" y="424" width="636" height="58" rx="6" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="104" y="424" width="4" height="58" rx="2" fill="#2c6b4c"/>
+<text x="122" y="448" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="11.5" fill="#2c6b4c" font-weight="700">05</text>
+<text x="150" y="448" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.5" fill="#1b241f" font-weight="700">安全校验与吸附 Guard</text>
+<text x="122" y="468" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">校验风险白名单、置信度 ≥ 0.85、画面时效；落入候选框中心则吸附至控件中心</text>
+<line x1="422" y1="482" x2="422" y2="496" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<rect x="104" y="498" width="636" height="58" rx="6" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="104" y="498" width="4" height="58" rx="2" fill="#2c6b4c"/>
+<text x="122" y="522" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="11.5" fill="#2c6b4c" font-weight="700">06</text>
+<text x="150" y="522" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.5" fill="#1b241f" font-weight="700">设备执行 Execute</text>
+<text x="122" y="542" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">发送单次 tap / swipe(含加速度) / back / home / input_text，写审计前帧</text>
+<line x1="422" y1="556" x2="422" y2="570" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<rect x="104" y="572" width="636" height="58" rx="6" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="104" y="572" width="4" height="58" rx="2" fill="#2c6b4c"/>
+<text x="122" y="596" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="11.5" fill="#2c6b4c" font-weight="700">07</text>
+<text x="150" y="596" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.5" fill="#1b241f" font-weight="700">结果验证与校正 Verify</text>
+<text x="122" y="616" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">回传后帧比对；未变化则自动框内 4 点校正，仍未命中叠加红准星反馈给下一轮</text>
+<path d="M104 601 L66 601 L66 157 L102 157" fill="none" stroke="#2c6b4c" stroke-width="1.8" marker-end="url(#arG)"/>
+<rect x="44" y="362" width="44" height="24" rx="4" fill="#eef4ec" stroke="#b8cbb4"/>
+<text x="66" y="378" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="9.5" fill="#1e4933" font-weight="700" text-anchor="middle">下一轮</text>
+<rect x="782" y="128" width="390" height="174" rx="7" fill="#edf2f6" stroke="#d9d3c3"/>
+<rect x="782" y="128" width="3.5" height="174" rx="1.5" fill="#34596e" opacity="0.92"/>
+<text x="797" y="151" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">游戏级长期记忆 agent.sqlite3</text>
+<text x="1160" y="150" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#34596e" font-weight="600" text-anchor="end">agent_memory.py</text>
+<text x="797" y="171.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">runs / steps / goals · 完整操作轨迹与前后帧证据</text>
+<text x="797" y="187.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">documents (FTS5) · 来源校验通过后即时入库检索</text>
+<text x="797" y="204.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">5 大经验分类：机型 / 排障 / 操作指南 / 攻略 / 验证码</text>
+<text x="797" y="220.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">navigation_memory · 确认跳转自动沉淀坐标与前后帧</text>
+<text x="797" y="237.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">experience_scripts · 逐步核对画面的可复用导航脚本</text>
+<text x="797" y="253.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">context_summaries · 长周期目标持久化断点续跑</text>
+<text x="797" y="270.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">支持 JSON 记忆包导出 / 导入，采集任务自动隔离</text>
+<line x1="782" y1="262" x2="742" y2="262" stroke="#34596e" stroke-width="1.6" marker-end="url(#arS)"/>
+<line x1="740" y1="601" x2="780" y2="601" stroke="#9a6220" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arA)"/>
+<rect x="782" y="322" width="390" height="152" rx="7" fill="#fbf5ea" stroke="#d9d3c3"/>
+<rect x="782" y="322" width="3.5" height="152" rx="1.5" fill="#9a6220" opacity="0.92"/>
+<text x="797" y="345" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">双 Watchdog 与子任务代理</text>
+<text x="1160" y="344" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#9a6220" font-weight="600" text-anchor="end">watchdog / subagent</text>
+<text x="797" y="365.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">停滞 Watchdog：连续无进展 / 循环 / 4 次等待自动介入</text>
+<text x="797" y="381.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">进度 Watchdog：每 5 分钟独立汇总目标进度与耗时</text>
+<text x="797" y="398.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">子任务代理：独立上下文、串行设备锁、风险只缩不扩</text>
+<text x="797" y="414.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">统一模型配置：3 个辅助角色默认继承主模型，支持覆盖</text>
+<text x="797" y="431.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">API 自动退避重试（执行 5 次 / 探索 10 次，不重试输入）</text>
+<rect x="782" y="494" width="390" height="136" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="782" y="494" width="3.5" height="136" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="797" y="517" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">人机协作与硬边界保护</text>
+<text x="1160" y="516" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#2c6b4c" font-weight="600" text-anchor="end">questions / harness</text>
+<text x="797" y="537.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">ask_user 表单：暂停设备等待回答，支持运行中追加指令</text>
+<text x="797" y="553.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">短信验证码 / 实名字段引用回答填写，工作上下文脱敏</text>
+<text x="797" y="570.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">timer 插件：1–600 秒定时等待，可被用户随时打断</text>
+<text x="797" y="586.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">付费 / 抽卡 / 删号 / 密码 / 人脸验证一律立即停止</text>
+<rect x="48" y="654" width="1124" height="72" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<text x="68" y="681" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="11.5" fill="#1b241f" font-weight="700">8 个内置插件（按需组合注入提示词与能力）</text>
+<rect x="68" y="692" width="126" height="21" rx="4" fill="#eef3ea" stroke="#c7d5c3"/><text x="131.0" y="706" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#24422f" text-anchor="middle">mobile_use</text>
+<rect x="204" y="692" width="126" height="21" rx="4" fill="#eef3ea" stroke="#c7d5c3"/><text x="267.0" y="706" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#24422f" text-anchor="middle">user_select</text>
+<rect x="340" y="692" width="126" height="21" rx="4" fill="#eef3ea" stroke="#c7d5c3"/><text x="403.0" y="706" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#24422f" text-anchor="middle">memory</text>
+<rect x="476" y="692" width="126" height="21" rx="4" fill="#eef3ea" stroke="#c7d5c3"/><text x="539.0" y="706" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#24422f" text-anchor="middle">plan_tasks</text>
+<rect x="612" y="692" width="126" height="21" rx="4" fill="#eef3ea" stroke="#c7d5c3"/><text x="675.0" y="706" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#24422f" text-anchor="middle">screen_memory</text>
+<rect x="748" y="692" width="126" height="21" rx="4" fill="#eef3ea" stroke="#c7d5c3"/><text x="811.0" y="706" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#24422f" text-anchor="middle">region_detect</text>
+<rect x="884" y="692" width="126" height="21" rx="4" fill="#eef3ea" stroke="#c7d5c3"/><text x="947.0" y="706" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#24422f" text-anchor="middle">timer</text>
+<rect x="1020" y="692" width="126" height="21" rx="4" fill="#eef3ea" stroke="#c7d5c3"/><text x="1083.0" y="706" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#24422f" text-anchor="middle">subagent</text>
+</svg>

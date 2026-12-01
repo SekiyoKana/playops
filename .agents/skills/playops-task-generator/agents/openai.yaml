@@ -1,0 +1,4 @@
+interface:
+  display_name: "PlayOps 任务编排生成"
+  short_description: "基于现有适配器生成任务步骤、依赖与周期并执行配置校验"
+  default_prompt: "使用 $playops-task-generator，在现有适配器中生成任务编排并验证所有引用与完成条件。"

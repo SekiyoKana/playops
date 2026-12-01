@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="990" viewBox="0 0 1260 990">
+<defs>
+  <marker id="arG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2c6b4c"/></marker>
+  <marker id="arA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9a6220"/></marker>
+  <marker id="arS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#34596e"/></marker>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.85" fill="#cfcaba" opacity="0.55"/></pattern>
+</defs>
+<rect width="1260" height="990" fill="#f6f4ec"/>
+<rect width="1260" height="990" fill="url(#dots)"/>
+
+<rect x="48" y="30" width="12" height="12" fill="#2c6b4c"/>
+<rect x="64" y="30" width="12" height="12" fill="none" stroke="#2c6b4c" stroke-width="1.5"/>
+<text x="88" y="59" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="25" fill="#1b241f" font-weight="700">PLAYOPS · SLG Agent 系统架构</text>
+<text x="88" y="83" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#43524a">本地优先的 Android SLG 双引擎架构：模块化工作台 · 确定性多任务 YOLO · 自主视觉助手</text>
+<text x="1212" y="49" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.5" fill="#2c6b4c" font-weight="700" text-anchor="end" letter-spacing="1.5">ARCHITECTURE  v0.2.0</text>
+<text x="1212" y="67" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#67766d" text-anchor="end">Python 3.11+ · FastAPI · SQLite WAL · ONNX Runtime</text>
+<text x="1212" y="85" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="9.5" fill="#67766d" text-anchor="end">实线 = 控制与数据流 · 虚线 = 沉淀与回放验证</text>
+<line x1="48" y1="102" x2="1212" y2="102" stroke="#1b241f" stroke-width="1.2"/>
+
+<text x="48" y="128" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.2" fill="#2c6b4c" font-weight="700" letter-spacing="1.2">01</text><text x="72" y="128" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="11.2" fill="#1b241f" font-weight="700">入口与交互层 ENTRY &amp; WORKBENCH</text>
+<rect x="48" y="138" width="360" height="122" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="48" y="138" width="3.5" height="122" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="63" y="161" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">单页本地工作台 (无构建步骤)</text>
+<text x="396" y="160" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#2c6b4c" font-weight="600" text-anchor="end">static/index.html</text>
+<text x="63" y="181.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">5 视图：指挥工作台 / 任务编排 / 适配器 / 插件 / 知识</text>
+<text x="63" y="197.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">实时视频：WebCodecs H.264 优先，自动回退 MJPEG</text>
+<text x="63" y="214.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">左栏确定性自动化任务 HUD · 右栏开放式游戏助手</text>
+<text x="63" y="230.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">识别框叠加（无障碍 / YOLO / 面板）仅用于人工监看</text>
+<rect x="430" y="138" width="490" height="122" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="430" y="138" width="3.5" height="122" rx="1.5" fill="#34596e" opacity="0.92"/>
+<text x="445" y="161" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">模块化 FastAPI 本地网关 (127.0.0.1)</text>
+<text x="908" y="160" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#34596e" font-weight="600" text-anchor="end">web.py + routes/</text>
+<text x="445" y="181.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">web.py 安全壳：Host + Origin 同源 + X-Playops-Token 校验</text>
+<text x="445" y="197.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">routes/devices.py · 设备扫描、无线 ADB、模拟器、App 连接</text>
+<text x="445" y="214.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">routes/sessions.py · 会话控制、确定性任务执行、视频流、APK</text>
+<text x="445" y="230.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">routes/agent.py + adapters.py · 助手对话、进度、多任务 CRUD</text>
+<rect x="942" y="138" width="270" height="122" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="942" y="138" width="3.5" height="122" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="957" y="161" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">命令行 &amp; 双击启动</text>
+<text x="1200" y="160" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#2c6b4c" font-weight="600" text-anchor="end">cli.py</text>
+<text x="957" y="181.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">PlayOps.app / 启动工作台.* 自动拉起</text>
+<text x="957" y="197.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">slg-agent validate / plan / run</text>
+<text x="957" y="214.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">slg-agent serve / status / resolve</text>
+<text x="957" y="230.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">JSON 输出 + 退出码 0/1/2/130</text>
+<line x1="408" y1="199" x2="428" y2="199" stroke="#2c6b4c" stroke-width="1.6" marker-end="url(#arG)"/>
+<line x1="675" y1="260" x2="675" y2="294" stroke="#2c6b4c" stroke-width="1.6" marker-end="url(#arG)"/>
+<line x1="1077" y1="260" x2="1077" y2="294" stroke="#2c6b4c" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arG)"/>
+<text x="48" y="288" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.2" fill="#2c6b4c" font-weight="700" letter-spacing="1.2">02</text><text x="72" y="288" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="11.2" fill="#1b241f" font-weight="700">平台编排与领域服务 ORCHESTRATION &amp; SERVICES</text>
+<rect x="48" y="298" width="286" height="118" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="48" y="298" width="3.5" height="118" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="63" y="321" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">Platform &amp; Session</text>
+<text x="322" y="320" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#2c6b4c" font-weight="600" text-anchor="end">platform.py</text>
+<text x="63" y="341.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">每设备独立线程 + 统一状态派生</text>
+<text x="63" y="357.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">FrameHub / VideoHub 共享画面采集</text>
+<text x="63" y="374.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">SynchronizedDevice 串行化截屏与输入</text>
+<text x="63" y="390.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">XAPK / APK 解包与 OBB 自动推送</text>
+<rect x="352" y="298" width="300" height="118" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="352" y="298" width="3.5" height="118" rx="1.5" fill="#9a6220" opacity="0.92"/>
+<text x="367" y="321" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">AdapterService (多任务管理)</text>
+<text x="640" y="320" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#9a6220" font-weight="600" text-anchor="end">adapter_service.py</text>
+<text x="367" y="341.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">1 游戏 = 1 适配器 yolo.&lt;package&gt;</text>
+<text x="367" y="357.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">自动采集 → 标注 → 训练 → 回放 → 启用</text>
+<text x="367" y="374.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">同游戏多任务增量合并 + 版本递增</text>
+<text x="367" y="390.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">单任务安全删除（依赖/运行态保护）</text>
+<rect x="670" y="298" width="260" height="118" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="670" y="298" width="3.5" height="118" rx="1.5" fill="#34596e" opacity="0.92"/>
+<text x="685" y="321" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">ModelConfigManager</text>
+<text x="918" y="320" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#34596e" font-weight="600" text-anchor="end">model_config.py</text>
+<text x="685" y="341.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">单一真相源（主模型 + 角色覆盖）</text>
+<text x="685" y="357.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">主模型 / 停滞 &amp; 进度 Watchdog</text>
+<text x="685" y="374.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Task Planner 独立角色配置</text>
+<text x="685" y="390.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">0600 落盘 · API Key 永不回传前端</text>
+<rect x="948" y="298" width="264" height="118" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="948" y="298" width="3.5" height="118" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="963" y="321" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">ADB / Wireless / Plugins</text>
+<text x="1200" y="320" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#2c6b4c" font-weight="600" text-anchor="end">adb / emulator</text>
+<text x="963" y="341.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">内置三平台 ADB 37.0.1 + SHA-256</text>
+<text x="963" y="357.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Wi-Fi 配对码仅走 stdin 不落盘</text>
+<text x="963" y="374.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">内置 Android 15 模拟器多实例</text>
+<text x="963" y="390.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">本地 OmniParser YOLOv8 图标检测</text>
+<line x1="330" y1="416" x2="330" y2="452" stroke="#2c6b4c" stroke-width="1.6" marker-end="url(#arG)"/>
+<line x1="900" y1="416" x2="900" y2="452" stroke="#34596e" stroke-width="1.6" marker-end="url(#arS)"/>
+<text x="48" y="446" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.2" fill="#2c6b4c" font-weight="700" letter-spacing="1.2">03</text><text x="72" y="446" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="11.2" fill="#1b241f" font-weight="700">双引擎核心 DUAL EXECUTION ENGINES</text>
+<rect x="48" y="456" width="566" height="214" rx="8" fill="#eef4ec" stroke="#b8cbb4" stroke-width="1.2"/>
+<text x="64" y="480" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="13" fill="#1e4933" font-weight="700">左引擎 · 确定性多任务编排 (零模型调用)</text>
+<text x="598" y="479" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#2c6b4c" text-anchor="end">config / vision / runner / store</text>
+<rect x="62" y="492" width="262" height="164" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="62" y="492" width="3.5" height="164" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="77" y="515" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">Schema=2 多任务清单 + Vision</text>
+<text x="77" y="535.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">manifest.json + verification.json</text>
+<text x="77" y="551.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">每任务独立 detectors/&lt;task&gt;.onnx</text>
+<text x="77" y="568.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">命名空间选择器 &lt;task&gt;.&lt;label&gt;</text>
+<text x="77" y="584.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">all / any 组合与环路静态校验</text>
+<text x="77" y="601.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">按 (frame, detector) 缓存 ONNX 推理</text>
+<text x="77" y="617.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">plan_tasks 技能自动补齐 depends_on</text>
+<rect x="338" y="492" width="262" height="164" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="338" y="492" width="3.5" height="164" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="353" y="515" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">Runner + SQLite WAL 账本</text>
+<text x="353" y="535.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">daily（时区+重置小时）/ interval</text>
+<text x="353" y="551.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">设备 + 账号双租约（多进程安全）</text>
+<text x="353" y="568.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">每步先查 expect，已满足则跳过点击</text>
+<text x="353" y="584.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">写 pending → 输入 → 轮询验证</text>
+<text x="353" y="601.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">不可重放失败 → attention 等人工</text>
+<text x="353" y="617.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">最终核对 final + 截图审计证据</text>
+<rect x="646" y="456" width="566" height="214" rx="8" fill="#edf2f6" stroke="#b6c9d6" stroke-width="1.2"/>
+<text x="662" y="480" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="13" fill="#214256" font-weight="700">右引擎 · 自主视觉游戏助手 (VLM + 插件)</text>
+<text x="1196" y="479" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#34596e" text-anchor="end">autonomous / subagent / memory</text>
+<rect x="660" y="492" width="262" height="164" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="660" y="492" width="3.5" height="164" rx="1.5" fill="#34596e" opacity="0.92"/>
+<text x="675" y="515" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">AutonomousAgent + Subagent</text>
+<text x="675" y="535.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">双模式：执行目标 / 自由探索</text>
+<text x="675" y="551.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">8 个可组合插件按需注入规则</text>
+<text x="675" y="568.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">无障碍 + YOLO + 面板候选框吸附</text>
+<text x="675" y="584.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">未命中自动框内 4 点校正 + 红准星</text>
+<text x="675" y="601.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">停滞 Watchdog + 5 分钟进度汇总</text>
+<text x="675" y="617.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">子任务代理（权限仅缩小、禁递归）</text>
+<rect x="936" y="492" width="262" height="164" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="936" y="492" width="3.5" height="164" rx="1.5" fill="#34596e" opacity="0.92"/>
+<text x="951" y="515" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">AgentMemory + TaskJournal</text>
+<text x="951" y="535.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">每「游戏 + 账号」独立 agent.sqlite3</text>
+<text x="951" y="551.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">中文二元切词 FTS5 经验即时检索</text>
+<text x="951" y="568.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">页面跳转记忆 + 可复用导航脚本</text>
+<text x="951" y="584.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">上下文按窗口 75% 自动增量压缩</text>
+<text x="951" y="601.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">内部导航采集与用户进度完全隔离</text>
+<text x="951" y="617.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">支持 JSON 记忆包导出与导入迁移</text>
+<path d="M646 565 L616 565" stroke="#9a6220" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arA)"/>
+<rect x="598" y="534" width="66" height="22" rx="4" fill="#fbf2e3" stroke="#d8b589"/>
+<text x="631" y="549" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="9.5" fill="#8b5518" font-weight="700" text-anchor="middle">沉淀生成</text>
+<line x1="470" y1="670" x2="470" y2="706" stroke="#2c6b4c" stroke-width="1.6" marker-end="url(#arG)"/>
+<line x1="900" y1="670" x2="900" y2="706" stroke="#34596e" stroke-width="1.6" marker-end="url(#arS)"/>
+<text x="48" y="700" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.2" fill="#2c6b4c" font-weight="700" letter-spacing="1.2">04</text><text x="72" y="700" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="11.2" fill="#1b241f" font-weight="700">设备传输与存储 DEVICE TRANSPORTS &amp; STORAGE</text>
+<rect x="48.0" y="710" width="222" height="108" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="48.0" y="710" width="3.5" height="108" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="63.0" y="733" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">Android ADB</text>
+<text x="258.0" y="732" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#2c6b4c" font-weight="600" text-anchor="end">ADBDevice</text>
+<text x="63.0" y="753.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">USB / Wi-Fi 无线调试</text>
+<text x="63.0" y="769.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">scrcpy H.264 + 无障碍树</text>
+<text x="63.0" y="786.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">唤醒保活 + APK/XAPK</text>
+<rect x="283.5" y="710" width="222" height="108" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="283.5" y="710" width="3.5" height="108" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="298.5" y="733" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">PlayOps Link App</text>
+<text x="493.5" y="732" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#2c6b4c" font-weight="600" text-anchor="end">LanDevice</text>
+<text x="298.5" y="753.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Android 局域网直连（免 ADB）</text>
+<text x="298.5" y="769.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">二维码 6 位一次性配对</text>
+<text x="298.5" y="786.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">无障碍手势 / 加速拖拽</text>
+<rect x="519.0" y="710" width="222" height="108" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="519.0" y="710" width="3.5" height="108" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="534.0" y="733" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">内置 Android / iOS</text>
+<text x="729.0" y="732" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#2c6b4c" font-weight="600" text-anchor="end">Emulator</text>
+<text x="534.0" y="753.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Android 15 多 AVD 开关机</text>
+<text x="534.0" y="769.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">gRPC 直连 + 剪贴板输入</text>
+<text x="534.0" y="786.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">iOS Simulator (idb)</text>
+<rect x="754.5" y="710" width="222" height="108" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="754.5" y="710" width="3.5" height="108" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="769.5" y="733" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">IRONHAVEN 演示环境</text>
+<text x="964.5" y="732" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#2c6b4c" font-weight="600" text-anchor="end">DemoDevice</text>
+<text x="769.5" y="753.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">内置可交互 SLG 模拟游戏</text>
+<text x="769.5" y="769.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">零设备零模型跑通全流程</text>
+<text x="769.5" y="786.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">支持一键重置状态</text>
+<rect x="990.0" y="710" width="222" height="108" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="990.0" y="710" width="3.5" height="108" rx="1.5" fill="#9a6220" opacity="0.92"/>
+<text x="1005.0" y="733" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">本地持久化目录</text>
+<text x="1200.0" y="732" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#9a6220" font-weight="600" text-anchor="end">runtime/</text>
+<text x="1005.0" y="753.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">platform.json (0600 权限)</text>
+<text x="1005.0" y="769.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">state.sqlite3 / agents/*</text>
+<text x="1005.0" y="786.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">adapters/yolo.&lt;pkg&gt;/v&lt;N&gt;/</text>
+<text x="48" y="846" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.2" fill="#2c6b4c" font-weight="700" letter-spacing="1.2">05</text><text x="72" y="846" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="11.2" fill="#1b241f" font-weight="700">安全不变量 SAFETY INVARIANTS</text>
+<rect x="48" y="856" width="1164" height="96" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<text x="68" y="882" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.5" fill="#2c6b4c" font-weight="700">01</text>
+<text x="98" y="882" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="11" fill="#1b241f">先写 pending 再输入，结果必须二次验证，不可重放动作结果不明立即进入 attention</text>
+<text x="68" y="908" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.5" fill="#2c6b4c" font-weight="700">02</text>
+<text x="98" y="908" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="11" fill="#1b241f">设备 + 账号双租约互斥；模型仅输出结构化 JSON（坐标 / 任务 ID），绝不执行任意代码或 Shell</text>
+<text x="68" y="934" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.5" fill="#2c6b4c" font-weight="700">03</text>
+<text x="98" y="934" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="11" fill="#1b241f">禁止自动支付、充值、抽卡、删号、解散与密码输入；仅监听 127.0.0.1 并强制 Host/Origin/Token 校验</text>
+<text x="48" y="974" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#67766d">src/slg_agent/ · web.py · routes/ · platform.py · adapter_service.py · model_config.py · runner.py · autonomous.py · agent_memory.py</text>
+</svg>

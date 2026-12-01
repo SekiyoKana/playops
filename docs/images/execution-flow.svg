@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1030" viewBox="0 0 1200 1030">
+<defs>
+  <marker id="arG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2c6b4c"/></marker>
+  <marker id="arA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9a6220"/></marker>
+  <marker id="arS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#34596e"/></marker>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.85" fill="#cfcaba" opacity="0.55"/></pattern>
+</defs>
+<rect width="1200" height="1030" fill="#f6f4ec"/>
+<rect width="1200" height="1030" fill="url(#dots)"/>
+<rect x="50" y="30" width="11" height="11" fill="#2c6b4c"/>
+<rect x="65" y="30" width="11" height="11" fill="none" stroke="#2c6b4c" stroke-width="1.4"/>
+<text x="88.0" y="60.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="26" fill="#1b241f" font-weight="700" text-anchor="start">一次任务执行的闭环</text>
+<text x="90.0" y="84.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="12" fill="#43524a" font-weight="normal" text-anchor="start">Runner.run()：观察 → 判定 → 输入 → 验证；异常即停、留下证据、等人处理</text>
+<text x="1150.0" y="52.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.5" fill="#2c6b4c" font-weight="600" text-anchor="end" letter-spacing="1.6">执行流程  EXECUTION</text>
+<text x="1150.0" y="70.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.0" fill="#67766d" font-weight="normal" text-anchor="end">v0.2.0 · runner.py / store.py / vision.py</text>
+<text x="1150.0" y="88.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.0" fill="#67766d" font-weight="normal" text-anchor="end">绿 = 主路径 · 琥珀 = 异常 · 蓝 = 人工介入</text>
+<line x1="50" y1="104" x2="1150" y2="104" stroke="#1b241f" stroke-width="1.1"/>
+<rect x="700" y="136" width="440" height="58" rx="6" fill="#e8eef1" stroke="#d9d3c3"/>
+<rect x="700" y="136" width="3" height="58" rx="1.5" fill="#34596e" opacity="0.9"/>
+<text x="716.0" y="160.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="11.4" fill="#1b241f" font-weight="600" text-anchor="start">发起一次运行</text>
+<text x="716.0" y="175.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#43524a" font-weight="normal" text-anchor="start">Web：Session.start(tasks, scheduled) · CLI：slg-agent run / serve → 新线程</text>
+<line x1="700.0" y1="165.0" x2="644.0" y2="165.0" stroke="#34596e" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arS)"/>
+<rect x="60" y="136" width="580" height="58" rx="6" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="60" y="136" width="3" height="58" rx="1.5" fill="#2c6b4c" opacity="0.9"/>
+<text x="76.0" y="160.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="11.6" fill="#1b241f" font-weight="600" text-anchor="start">① 选择任务与依赖闭包</text>
+<text x="76.0" y="175.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#43524a" font-weight="normal" text-anchor="start">select_tasks()：--tasks / --goal 二选一；自动补齐 depends_on，顺序由配置固定</text>
+<rect x="60" y="210" width="580" height="58" rx="6" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="60" y="210" width="3" height="58" rx="1.5" fill="#2c6b4c" opacity="0.9"/>
+<text x="76.0" y="234.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="11.6" fill="#1b241f" font-weight="600" text-anchor="start">② 校验操作风险分类</text>
+<text x="76.0" y="249.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#43524a" font-weight="normal" text-anchor="start">每个 step.risk 必须属于 policy.allowed_risks，否则整轮拒绝、不接触设备</text>
+<rect x="60" y="284" width="580" height="58" rx="6" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="60" y="284" width="3" height="58" rx="1.5" fill="#9a6220" opacity="0.9"/>
+<text x="76.0" y="308.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="11.6" fill="#1b241f" font-weight="600" text-anchor="start">③ 存在未确认的历史操作？</text>
+<text x="76.0" y="323.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#43524a" font-weight="normal" text-anchor="start">store.unresolved()：attention，或跨调度窗口仍为 pending 的动作</text>
+<rect x="60" y="358" width="580" height="58" rx="6" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="60" y="358" width="3" height="58" rx="1.5" fill="#2c6b4c" opacity="0.9"/>
+<text x="76.0" y="382.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="11.6" fill="#1b241f" font-weight="600" text-anchor="start">④ 抢占租约与运行记录</text>
+<text x="76.0" y="397.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#43524a" font-weight="normal" text-anchor="start">lock(device) + lock(account) + claim(window, max_attempts)；同窗口已完成则 already_complete</text>
+<rect x="60" y="432" width="580" height="264" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="60" y="432" width="580" height="34" rx="7" fill="#e7efe7"/>
+<rect x="60" y="456" width="580" height="10" fill="#e7efe7"/>
+<text x="76.0" y="454.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="11.8" fill="#24422f" font-weight="600" text-anchor="start">⑤ 逐步执行每个 step</text>
+<text x="626.0" y="454.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.8" fill="#2c6b4c" font-weight="normal" text-anchor="end">循环 · 直到全部通过</text>
+<rect x="76" y="474" width="548" height="44" rx="4" fill="#f7f4e9" stroke="#e5e0d1"/>
+<text x="88.0" y="500.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.4" fill="#2c6b4c" font-weight="700" text-anchor="start">01</text>
+<text x="114.0" y="500.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.8" fill="#1b241f" font-weight="500" text-anchor="start">截图 + 屏蔽页检查</text>
+<text x="612.0" y="500.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="8.9" fill="#67766d" font-weight="normal" text-anchor="end">命中 blocked_selectors → attention</text>
+<rect x="76" y="524" width="548" height="44" rx="4" fill="#f7f4e9" stroke="#e5e0d1"/>
+<text x="88.0" y="550.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.4" fill="#2c6b4c" font-weight="700" text-anchor="start">02</text>
+<text x="114.0" y="550.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.8" fill="#1b241f" font-weight="500" text-anchor="start">expect 已成立？</text>
+<text x="612.0" y="550.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="8.9" fill="#67766d" font-weight="normal" text-anchor="end">是 → 跳过输入，并 verify 旧 pending</text>
+<rect x="76" y="574" width="548" height="44" rx="4" fill="#f7f4e9" stroke="#e5e0d1"/>
+<text x="88.0" y="600.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.4" fill="#2c6b4c" font-weight="700" text-anchor="start">03</text>
+<text x="114.0" y="600.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.8" fill="#1b241f" font-weight="500" text-anchor="start">定位 target</text>
+<text x="612.0" y="600.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="8.9" fill="#67766d" font-weight="normal" text-anchor="end">optional 缺失即跳过；不用记忆坐标</text>
+<rect x="76" y="624" width="548" height="44" rx="4" fill="#f7f4e9" stroke="#e5e0d1"/>
+<text x="88.0" y="650.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.4" fill="#2c6b4c" font-weight="700" text-anchor="start">04</text>
+<text x="114.0" y="650.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.8" fill="#1b241f" font-weight="500" text-anchor="start">写 pending → 输入 → 轮询 expect</text>
+<text x="612.0" y="650.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="8.9" fill="#67766d" font-weight="normal" text-anchor="end">verified 才算完成</text>
+<text x="76.0" y="686.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.6" fill="#67766d" font-weight="normal" text-anchor="start">每次判定前重新截图；单任务动作次数受 max_actions_per_task 限制</text>
+<rect x="60" y="712" width="580" height="58" rx="6" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="60" y="712" width="3" height="58" rx="1.5" fill="#2c6b4c" opacity="0.9"/>
+<text x="76.0" y="736.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="11.6" fill="#1b241f" font-weight="600" text-anchor="start">⑥ 校验任务完成条件 final</text>
+<text x="76.0" y="751.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#43524a" font-weight="normal" text-anchor="start">不成立 → failed + 截图；成立才进入完成分支，不按“操作已发出”推断成功</text>
+<rect x="60" y="786" width="580" height="58" rx="6" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="60" y="786" width="3" height="58" rx="1.5" fill="#2c6b4c" opacity="0.9"/>
+<text x="76.0" y="810.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="11.6" fill="#1b241f" font-weight="600" text-anchor="start">⑦ 落库、截图与事件</text>
+<text x="76.0" y="825.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#43524a" font-weight="normal" text-anchor="start">finish(complete) · task_complete 事件 · screenshots/&lt;owner&gt;/&lt;task&gt;.png</text>
+<rect x="60" y="860" width="580" height="58" rx="6" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="60" y="860" width="3" height="58" rx="1.5" fill="#2c6b4c" opacity="0.9"/>
+<text x="76.0" y="884.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="11.6" fill="#1b241f" font-weight="600" text-anchor="start">⑧ finally 释放租约</text>
+<text x="76.0" y="899.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#43524a" font-weight="normal" text-anchor="start">无论成功、失败还是等待人工处理，设备与账号锁都会释放</text>
+<line x1="350.0" y1="194.0" x2="350.0" y2="206.0" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<line x1="350.0" y1="268.0" x2="350.0" y2="280.0" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<line x1="350.0" y1="342.0" x2="350.0" y2="354.0" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<line x1="350.0" y1="416.0" x2="350.0" y2="428.0" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<line x1="350.0" y1="696.0" x2="350.0" y2="708.0" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<line x1="350.0" y1="770.0" x2="350.0" y2="782.0" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<line x1="350.0" y1="844.0" x2="350.0" y2="856.0" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<text x="884.0" y="90.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9" fill="#1b241f" font-weight="normal" text-anchor="start"></text>
+<rect x="700" y="284" width="440" height="58" rx="6" fill="#f6ecdc" stroke="#d9d3c3"/>
+<rect x="700" y="284" width="3" height="58" rx="1.5" fill="#9a6220" opacity="0.9"/>
+<text x="716.0" y="308.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="11.2" fill="#1b241f" font-weight="600" text-anchor="start">整轮返回 attention</text>
+<text x="716.0" y="323.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#43524a" font-weight="normal" text-anchor="start">不接触设备；先处理历史未确认操作，再重跑</text>
+<line x1="640.0" y1="313.0" x2="696.0" y2="313.0" stroke="#9a6220" stroke-width="1.5" marker-end="url(#arA)"/>
+<rect x="648" y="300" width="26" height="15" fill="#f6f4ec"/>
+<text x="660.0" y="312.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#9a6220" font-weight="600" text-anchor="middle">是</text>
+<rect x="760" y="520" width="380" height="64" rx="6" fill="#f6ecdc" stroke="#d9d3c3"/>
+<rect x="760" y="520" width="3" height="64" rx="1.5" fill="#9a6220" opacity="0.9"/>
+<text x="776.0" y="544.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="11.2" fill="#1b241f" font-weight="600" text-anchor="start">输入已发出，但 expect 未确认</text>
+<text x="776.0" y="559.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#43524a" font-weight="normal" text-anchor="start">超时 / 定位失败 / ADB 或模型异常；按 replay_safe 分流</text>
+<rect x="700" y="620" width="215" height="84" rx="6" fill="#f6ecdc" stroke="#d9d3c3"/>
+<rect x="700" y="620" width="3" height="84" rx="1.5" fill="#9a6220" opacity="0.9"/>
+<text x="716.0" y="644.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="11.4" fill="#1b241f" font-weight="600" text-anchor="start">attention</text>
+<text x="716.0" y="659.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#43524a" font-weight="normal" text-anchor="start">可能已产生副作用：禁止自动重放，停止后</text>
+<text x="716.0" y="674.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#43524a" font-weight="normal" text-anchor="start">续任务</text>
+<rect x="935" y="620" width="205" height="84" rx="6" fill="#f6ecdc" stroke="#d9d3c3"/>
+<rect x="935" y="620" width="3" height="84" rx="1.5" fill="#9a6220" opacity="0.9"/>
+<text x="951.0" y="644.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="11.4" fill="#1b241f" font-weight="600" text-anchor="start">failed</text>
+<text x="951.0" y="659.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#43524a" font-weight="normal" text-anchor="start">确认未生效：按 max_attempts 重试，</text>
+<text x="951.0" y="674.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#43524a" font-weight="normal" text-anchor="start">或下轮再试</text>
+<rect x="700" y="736" width="440" height="140" rx="6" fill="#e8eef1" stroke="#d9d3c3"/>
+<rect x="700" y="736" width="3" height="140" rx="1.5" fill="#34596e" opacity="0.9"/>
+<text x="716.0" y="760.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="11.4" fill="#1b241f" font-weight="600" text-anchor="start">人工处理 · 执行记录 / CLI</text>
+<text x="716.0" y="786.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.6" fill="#43524a" font-weight="normal" text-anchor="start">retry：保留原操作记录，重新验证原结果</text>
+<text x="716.0" y="804.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.6" fill="#43524a" font-weight="normal" text-anchor="start">resolve complete：人工确认任务已完成</text>
+<text x="716.0" y="822.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.6" fill="#43524a" font-weight="normal" text-anchor="start">resolve failed：确认可以重试后重新执行</text>
+<text x="716.0" y="840.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.6" fill="#43524a" font-weight="normal" text-anchor="start">处理完成后，下一轮轮询或新调度窗口重新进入</text>
+<path d="M 640.0 634.0 L 690.0 634.0 L 690.0 552.0 L 756.0 552.0" fill="none" stroke="#9a6220" stroke-width="1.5" marker-end="url(#arA)"/>
+<rect x="686" y="556" width="52" height="14" fill="#f6f4ec"/>
+<text x="692.0" y="567.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.4" fill="#9a6220" font-weight="normal" text-anchor="start">异常分支</text>
+<line x1="812.0" y1="584.0" x2="812.0" y2="616.0" stroke="#9a6220" stroke-width="1.5" marker-end="url(#arA)"/>
+<line x1="1035.0" y1="584.0" x2="1035.0" y2="616.0" stroke="#9a6220" stroke-width="1.5" marker-end="url(#arA)"/>
+<rect x="818" y="592" width="40" height="14" fill="#f6f4ec"/>
+<text x="822.0" y="603.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.4" fill="#9a6220" font-weight="normal" text-anchor="start">false</text>
+<rect x="1041" y="592" width="34" height="14" fill="#f6f4ec"/>
+<text x="1045.0" y="603.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.4" fill="#9a6220" font-weight="normal" text-anchor="start">true</text>
+<text x="818.0" y="578.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="8" fill="#1b241f" font-weight="normal" text-anchor="start"></text>
+<line x1="812.0" y1="704.0" x2="812.0" y2="732.0" stroke="#34596e" stroke-width="1.5" marker-end="url(#arS)"/>
+<line x1="1035.0" y1="704.0" x2="1035.0" y2="732.0" stroke="#34596e" stroke-width="1.5" marker-end="url(#arS)"/>
+<rect x="60" y="944" width="1080" height="52" rx="6" fill="#e7efe7" stroke="#c9d9ca"/>
+<text x="76.0" y="966.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.8" fill="#2f4238" font-weight="normal" text-anchor="start">同一窗口再次运行：complete → already_complete · running → 租约有效 · failed → 按次数上限重试 · attention → 必须人工处理</text>
+<text x="76.0" y="984.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.8" fill="#2f4238" font-weight="normal" text-anchor="start">动作记录：pending（输入前） → verified（结果确认） / resolved_by_operator（人工 resolve）；未确认的 pending 永不自动重放</text>
+<text x="60.0" y="1018.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.6" fill="#67766d" font-weight="normal" text-anchor="start">对应代码：runner.py（run / _step / _wait）· store.py（claim / begin_action / finish / resolve）· vision.py（find）</text>
+</svg>

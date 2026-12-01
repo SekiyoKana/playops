@@ -1,0 +1,9 @@
+#!/bin/zsh
+set -e
+cd "$(dirname "$0")/../../.."
+mkdir -p runtime/workbench
+if [[ -x .venv/bin/python ]]; then
+  exec .venv/bin/python launch_workbench.py >>runtime/workbench/launcher.log 2>&1
+else
+  exec /usr/bin/env python3 launch_workbench.py >>runtime/workbench/launcher.log 2>&1
+fi

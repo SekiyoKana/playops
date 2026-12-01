@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="680" viewBox="0 0 1220 680">
+<defs>
+  <marker id="arG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2c6b4c"/></marker>
+  <marker id="arA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9a6220"/></marker>
+  <marker id="arS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#34596e"/></marker>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.85" fill="#cfcaba" opacity="0.55"/></pattern>
+</defs>
+<rect width="1220" height="680" fill="#f6f4ec"/>
+<rect width="1220" height="680" fill="url(#dots)"/>
+
+<rect x="48" y="30" width="12" height="12" fill="#2c6b4c"/>
+<rect x="64" y="30" width="12" height="12" fill="none" stroke="#2c6b4c" stroke-width="1.5"/>
+<text x="88" y="59" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="25" fill="#1b241f" font-weight="700">PLAYOPS 两段式闭环：探索 → 多任务 YOLO 沉淀</text>
+<text x="88" y="83" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#43524a">先由视觉助手探索跑通，再自动蒸馏为单游戏多任务 YOLO 适配器（yolo.&lt;package&gt;, schema=2）实现零模型日常托管</text>
+<text x="1172" y="49" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.5" fill="#2c6b4c" font-weight="700" text-anchor="end" letter-spacing="1.5">EXPLORE → DISTILL  v0.2.0</text>
+<text x="1172" y="67" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#67766d" text-anchor="end">adapter_service.py · adapter_generation.py · vision.py</text>
+<text x="1172" y="85" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="9.5" fill="#67766d" text-anchor="end">一游戏一适配器 · 每任务独立 ONNX · 离线回放验证 · 增量合并与单任务删除</text>
+<line x1="48" y1="102" x2="1172" y2="102" stroke="#1b241f" stroke-width="1.2"/>
+
+<rect x="48" y="124" width="1124" height="178" rx="8" fill="#edf2f6" stroke="#b6c9d6" stroke-width="1.2"/>
+<rect x="48" y="124" width="1124" height="34" rx="8" fill="#2c5973"/>
+<rect x="48" y="148" width="1124" height="10" fill="#2c5973"/>
+<text x="66" y="146" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.5" fill="#ffffff" font-weight="700">阶段一 · 自由探索与轨迹采集  STAGE 1 · EXPLORE &amp; CAPTURE</text>
+<text x="1154" y="146" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.5" fill="#d7e8f2" text-anchor="end">autonomous.py · navigation_capture</text>
+<rect x="68" y="174" width="250" height="110" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="68" y="174" width="3.5" height="110" rx="1.5" fill="#34596e" opacity="0.92"/>
+<text x="83" y="197" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">01  识别游戏</text>
+<text x="83" y="217.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">读取前台包名 + VLM 确认游戏</text>
+<text x="83" y="233.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">session.detected_game</text>
+<line x1="318" y1="229" x2="342" y2="229" stroke="#34596e" stroke-width="1.6" marker-end="url(#arS)"/>
+<rect x="344" y="174" width="250" height="110" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="344" y="174" width="3.5" height="110" rx="1.5" fill="#34596e" opacity="0.92"/>
+<text x="359" y="197" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">02  视觉探索</text>
+<text x="359" y="217.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">候选框吸附 + 框内校正走通路径</text>
+<text x="359" y="233.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">R1–Rn + screen_memory</text>
+<line x1="594" y1="229" x2="618" y2="229" stroke="#34596e" stroke-width="1.6" marker-end="url(#arS)"/>
+<rect x="620" y="174" width="250" height="110" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="620" y="174" width="3.5" height="110" rx="1.5" fill="#34596e" opacity="0.92"/>
+<text x="635" y="197" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">03  自动补采轨迹</text>
+<text x="635" y="217.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">纯 navigation 权限补足 ≥3 条独立轨迹</text>
+<text x="635" y="233.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">plugins=[&#x27;mobile_use&#x27;]</text>
+<line x1="870" y1="229" x2="894" y2="229" stroke="#34596e" stroke-width="1.6" marker-end="url(#arS)"/>
+<rect x="896" y="174" width="250" height="110" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="896" y="174" width="3.5" height="110" rx="1.5" fill="#34596e" opacity="0.92"/>
+<text x="911" y="197" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">04  隔离留证</text>
+<text x="911" y="217.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">保存前后帧 + 坐标，不污染用户进度</text>
+<text x="911" y="233.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">agent.sqlite3 + evidence/</text>
+<line x1="610" y1="302" x2="610" y2="334" stroke="#9a6220" stroke-width="2" marker-end="url(#arA)"/>
+<rect x="260" y="309" width="700" height="26" rx="5" fill="#fbf2e3" stroke="#d8b589"/>
+<text x="610" y="326" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.8" fill="#8b5518" font-weight="700" text-anchor="middle">POST /api/sessions/{key}/adapter-generation/automatic · 自动筛选 3 条同路线独立记录（最后 1 条留作盲测回放）</text>
+<rect x="48" y="344" width="1124" height="214" rx="8" fill="#eef4ec" stroke="#b8cbb4" stroke-width="1.2"/>
+<rect x="48" y="344" width="1124" height="34" rx="8" fill="#2c6b4c"/>
+<rect x="48" y="368" width="1124" height="10" fill="#2c6b4c"/>
+<text x="66" y="366" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.5" fill="#ffffff" font-weight="700">阶段二 · 多任务 YOLO 蒸馏与热启用  STAGE 2 · MULTI-TASK YOLO DISTILL &amp; HOT-PUBLISH</text>
+<text x="1154" y="366" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.5" fill="#d3ebd8" text-anchor="end">yolo.&lt;package&gt;/v&lt;N&gt;/ (schema=2)</text>
+<rect x="68" y="394" width="250" height="96" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="68" y="394" width="3.5" height="96" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="83" y="417" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">A  规划模型标注</text>
+<text x="83" y="437.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">核对控件框包含真实落点</text>
+<text x="83" y="453.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">task_planner role</text>
+<line x1="318" y1="442" x2="342" y2="442" stroke="#2c6b4c" stroke-width="1.6" marker-end="url(#arG)"/>
+<rect x="344" y="394" width="250" height="96" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="344" y="394" width="3.5" height="96" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="359" y="417" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">B  本地训练导出</text>
+<text x="359" y="437.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">每任务独立 detectors/&lt;task&gt;.onnx</text>
+<text x="359" y="453.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">YOLO11n CPU → ONNX</text>
+<line x1="594" y1="442" x2="618" y2="442" stroke="#2c6b4c" stroke-width="1.6" marker-end="url(#arG)"/>
+<rect x="620" y="394" width="250" height="96" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="620" y="394" width="3.5" height="96" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="635" y="417" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">C  单游戏增量合并</text>
+<text x="635" y="437.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">保留同游戏既有任务并递增 v&lt;N&gt;</text>
+<text x="635" y="453.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">manifest.json (schema=2)</text>
+<line x1="870" y1="442" x2="894" y2="442" stroke="#2c6b4c" stroke-width="1.6" marker-end="url(#arG)"/>
+<rect x="896" y="394" width="250" height="96" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="896" y="394" width="3.5" height="96" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="911" y="417" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">D  离线盲测回放</text>
+<text x="911" y="437.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Runner 实跑留出轨迹 + SHA-256</text>
+<text x="911" y="453.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">verification.json</text>
+<rect x="68" y="502" width="1084" height="42" rx="5" fill="#fffdf7" stroke="#d9d3c3"/>
+<text x="84" y="527" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.2" fill="#1b241f" font-weight="700">runtime/workbench/adapters/yolo.&lt;package&gt;/v&lt;N&gt;/</text>
+<rect x="450" y="512" width="130" height="21" rx="4" fill="#eef3ea" stroke="#c7d5c3"/><text x="515.0" y="526" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#24422f" text-anchor="middle">manifest.json</text>
+<rect x="592" y="512" width="185" height="21" rx="4" fill="#eef3ea" stroke="#c7d5c3"/><text x="684.5" y="526" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#24422f" text-anchor="middle">detectors/task_a.onnx</text>
+<rect x="789" y="512" width="185" height="21" rx="4" fill="#eef3ea" stroke="#c7d5c3"/><text x="881.5" y="526" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#24422f" text-anchor="middle">detectors/task_b.onnx</text>
+<rect x="986" y="512" width="152" height="21" rx="4" fill="#eef3ea" stroke="#c7d5c3"/><text x="1062.0" y="526" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#24422f" text-anchor="middle">verification.json</text>
+<rect x="48" y="576" width="550" height="78" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="48" y="576" width="3.5" height="78" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="63" y="599" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">日常运行期 · 零模型确定性托管</text>
+<text x="63" y="619.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Vision 按任务切换 ONNX · Runner 校验 pending/verified/final</text>
+<text x="63" y="635.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">plan_tasks 按目标多任务编排 · 支持 DELETE 单任务热更新</text>
+<rect x="622" y="576" width="550" height="78" rx="7" fill="#fbf5ea" stroke="#d9d3c3"/>
+<rect x="622" y="576" width="3.5" height="78" rx="1.5" fill="#9a6220" opacity="0.92"/>
+<text x="637" y="599" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">异常处理 · 不临场猜坐标</text>
+<text x="637" y="619.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">未见弹窗、游戏改版或不可重放未确认 → 立即进入 attention 留截图</text>
+<text x="637" y="635.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">支持人工核实（retry / complete / failed）或重新采集更新单任务</text>
+</svg>

@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="930" viewBox="0 0 1560 930">
+<defs>
+  <marker id="arG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2c6b4c"/></marker>
+  <marker id="arA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9a6220"/></marker>
+  <marker id="arS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#34596e"/></marker>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.85" fill="#cfcaba" opacity="0.55"/></pattern>
+</defs>
+<rect width="1560" height="930" fill="#f6f4ec"/>
+<rect width="1560" height="930" fill="url(#dots)"/>
+<rect x="50" y="30" width="11" height="11" fill="#2c6b4c"/>
+<rect x="65" y="30" width="11" height="11" fill="none" stroke="#2c6b4c" stroke-width="1.4"/>
+<text x="88.0" y="60.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="27" fill="#1b241f" font-weight="700" text-anchor="start">双模式：自由探索 × 沉淀执行</text>
+<text x="90.0" y="84.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="12" fill="#43524a" font-weight="normal" text-anchor="start">探索负责长本领，执行负责可复现；两者只通过「记忆 + 晋升闸门」相连。</text>
+<text x="1510.0" y="52.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.2" fill="#2c6b4c" font-weight="600" text-anchor="end" letter-spacing="1.5">TWO MODES  /  ONE MEMORY</text>
+<text x="1510.0" y="71.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.0" fill="#67766d" font-weight="normal" text-anchor="end">sandbox → sediment → production</text>
+<line x1="50" y1="104" x2="1510" y2="104" stroke="#1b241f" stroke-width="1.1"/>
+<line x1="50" y1="136" x2="1510" y2="136" stroke="#d9d3c3"/>
+<rect x="50" y="133" width="44" height="6" fill="#2c6b4c"/>
+<text x="106.0" y="152.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10" fill="#2c6b4c" font-weight="600" text-anchor="start" letter-spacing="1">A</text>
+<text x="130.0" y="152.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="12.4" fill="#1b241f" font-weight="600" text-anchor="start">自由探索</text>
+<text x="191.6" y="152.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#67766d" font-weight="normal" text-anchor="start" letter-spacing="1.6">EXPLORE · SANDBOX</text>
+<text x="1510.0" y="152.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.2" fill="#9a6220" font-weight="normal" text-anchor="end">不保证账户安全 · 只允许一次性账号</text>
+<rect x="60" y="160" width="450" height="140" rx="7" fill="#f7eddc" stroke="#d9d3c3"/>
+<rect x="60" y="160" width="3" height="140" rx="1.5" fill="#9a6220" opacity="0.85"/>
+<circle cx="84" cy="185" r="9" fill="#fffdf7" stroke="#9a6220" stroke-width="1"/>
+<text x="84.0" y="188.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="7.4" fill="#9a6220" font-weight="700" text-anchor="middle">01</text>
+<text x="102.0" y="190.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="12.8" fill="#1b241f" font-weight="600" text-anchor="start">沙箱</text>
+<text x="496.0" y="189.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.2" fill="#67766d" font-weight="normal" text-anchor="end">sandbox</text>
+<text x="76.0" y="218.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">一次性账号 / 模拟器</text>
+<text x="76.0" y="236.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">无支付方式 · 预算与急停</text>
+<text x="76.0" y="255.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">允许试错，不保证资产</text>
+<text x="76.0" y="289.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.4" fill="#9a6220" font-weight="normal" text-anchor="start">blast radius</text>
+<rect x="540" y="160" width="450" height="140" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="540" y="160" width="3" height="140" rx="1.5" fill="#9a6220" opacity="0.85"/>
+<circle cx="564" cy="185" r="9" fill="#fffdf7" stroke="#9a6220" stroke-width="1"/>
+<text x="564.0" y="188.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="7.4" fill="#9a6220" font-weight="700" text-anchor="middle">02</text>
+<text x="582.0" y="190.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="12.8" fill="#1b241f" font-weight="600" text-anchor="start">探索 Agent</text>
+<text x="976.0" y="189.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.2" fill="#67766d" font-weight="normal" text-anchor="end">VLM</text>
+<text x="556.0" y="218.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">看截图 → 提议动作 → 点击</text>
+<text x="556.0" y="236.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">好奇心 + 目标课程</text>
+<text x="556.0" y="255.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">无逐动作安全审批</text>
+<text x="556.0" y="289.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.4" fill="#9a6220" font-weight="normal" text-anchor="start">learn by doing</text>
+<rect x="1020" y="160" width="450" height="140" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="1020" y="160" width="3" height="140" rx="1.5" fill="#9a6220" opacity="0.85"/>
+<circle cx="1044" cy="185" r="9" fill="#fffdf7" stroke="#9a6220" stroke-width="1"/>
+<text x="1044.0" y="188.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="7.4" fill="#9a6220" font-weight="700" text-anchor="middle">03</text>
+<text x="1062.0" y="190.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="12.8" fill="#1b241f" font-weight="600" text-anchor="start">轨迹</text>
+<text x="1456.0" y="189.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.2" fill="#67766d" font-weight="normal" text-anchor="end">episodes</text>
+<text x="1036.0" y="218.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">每步前后截图</text>
+<text x="1036.0" y="236.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">动作 / 结果 / 理由 / 成本</text>
+<text x="1036.0" y="255.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">全量留痕，可回放</text>
+<text x="1036.0" y="289.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.4" fill="#9a6220" font-weight="normal" text-anchor="start">→ memory</text>
+<line x1="512" y1="230" x2="536" y2="230" stroke="#9a6220" stroke-width="1.5" marker-end="url(#arA)"/>
+<line x1="992" y1="230" x2="1016" y2="230" stroke="#9a6220" stroke-width="1.5" marker-end="url(#arA)"/>
+<line x1="1375" y1="300" x2="1375" y2="318" stroke="#9a6220" stroke-width="1.5" marker-end="url(#arA)"/>
+<rect x="1384" y="305" width="58" height="14" fill="#f6f4ec"/>
+<text x="1390.0" y="316.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.2" fill="#9a6220" font-weight="normal" text-anchor="start">写入记忆</text>
+<line x1="50" y1="324" x2="1510" y2="324" stroke="#d9d3c3"/>
+<rect x="50" y="321" width="44" height="6" fill="#2c6b4c"/>
+<text x="106.0" y="340.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10" fill="#2c6b4c" font-weight="600" text-anchor="start" letter-spacing="1">B</text>
+<text x="130.0" y="340.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="12.4" fill="#1b241f" font-weight="600" text-anchor="start">记忆与沉淀</text>
+<text x="204.0" y="340.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#67766d" font-weight="normal" text-anchor="start" letter-spacing="1.6">MEMORY &amp; SEDIMENT</text>
+<text x="1510.0" y="340.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.2" fill="#9a6220" font-weight="normal" text-anchor="end">唯一出口：晋升闸门</text>
+<rect x="1240" y="352" width="270" height="170" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="1240" y="352" width="3" height="170" rx="1.5" fill="#34596e" opacity="0.85"/>
+<circle cx="1264" cy="377" r="9" fill="#fffdf7" stroke="#34596e" stroke-width="1"/>
+<text x="1264.0" y="380.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="7.4" fill="#34596e" font-weight="700" text-anchor="middle">04</text>
+<text x="1282.0" y="382.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="12.8" fill="#1b241f" font-weight="600" text-anchor="start">Agent Memory</text>
+<text x="1496.0" y="381.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.2" fill="#67766d" font-weight="normal" text-anchor="end">memory</text>
+<text x="1256.0" y="410.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">情景：每步轨迹</text>
+<text x="1256.0" y="428.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">语义：屏幕 / 元素</text>
+<text x="1256.0" y="447.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">程序：流程 / 选择器</text>
+<text x="1256.0" y="465.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">评价：成功率 / 风险</text>
+<text x="1256.0" y="511.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.4" fill="#34596e" font-weight="normal" text-anchor="start">memory.sqlite3</text>
+<rect x="945" y="352" width="270" height="170" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="945" y="352" width="3" height="170" rx="1.5" fill="#34596e" opacity="0.85"/>
+<circle cx="969" cy="377" r="9" fill="#fffdf7" stroke="#34596e" stroke-width="1"/>
+<text x="969.0" y="380.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="7.4" fill="#34596e" font-weight="700" text-anchor="middle">05</text>
+<text x="987.0" y="382.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="12.8" fill="#1b241f" font-weight="600" text-anchor="start">候选流程</text>
+<text x="1201.0" y="381.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.2" fill="#67766d" font-weight="normal" text-anchor="end">miner</text>
+<text x="961.0" y="410.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">聚类成功轨迹</text>
+<text x="961.0" y="428.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">抽取最短路径</text>
+<text x="961.0" y="447.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">去重 / 合并 / 命名</text>
+<text x="961.0" y="511.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.4" fill="#34596e" font-weight="normal" text-anchor="start">candidates</text>
+<rect x="650" y="352" width="270" height="170" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="650" y="352" width="3" height="170" rx="1.5" fill="#34596e" opacity="0.85"/>
+<circle cx="674" cy="377" r="9" fill="#fffdf7" stroke="#34596e" stroke-width="1"/>
+<text x="674.0" y="380.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="7.4" fill="#34596e" font-weight="700" text-anchor="middle">06</text>
+<text x="692.0" y="382.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="12.8" fill="#1b241f" font-weight="600" text-anchor="start">编译</text>
+<text x="906.0" y="381.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.2" fill="#67766d" font-weight="normal" text-anchor="end">compiler</text>
+<text x="666.0" y="410.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">box → selector</text>
+<text x="666.0" y="428.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">路径 → steps</text>
+<text x="666.0" y="447.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">expect / final / risk</text>
+<text x="666.0" y="511.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.4" fill="#34596e" font-weight="normal" text-anchor="start">draft.toml</text>
+<rect x="355" y="352" width="270" height="170" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="355" y="352" width="3" height="170" rx="1.5" fill="#34596e" opacity="0.85"/>
+<circle cx="379" cy="377" r="9" fill="#fffdf7" stroke="#34596e" stroke-width="1"/>
+<text x="379.0" y="380.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="7.4" fill="#34596e" font-weight="700" text-anchor="middle">07</text>
+<text x="397.0" y="382.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="12.8" fill="#1b241f" font-weight="600" text-anchor="start">回放</text>
+<text x="611.0" y="381.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.2" fill="#67766d" font-weight="normal" text-anchor="end">validator</text>
+<text x="371.0" y="410.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">离线帧命中率</text>
+<text x="371.0" y="428.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">真机 3 次</text>
+<text x="371.0" y="447.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">截图对比 + 差异</text>
+<text x="371.0" y="511.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.4" fill="#34596e" font-weight="normal" text-anchor="start">report.md</text>
+<rect x="60" y="352" width="270" height="170" rx="7" fill="#f7eddc" stroke="#d9d3c3"/>
+<rect x="60" y="352" width="3" height="170" rx="1.5" fill="#9a6220" opacity="0.85"/>
+<circle cx="84" cy="377" r="9" fill="#fffdf7" stroke="#9a6220" stroke-width="1"/>
+<text x="84.0" y="380.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="7.4" fill="#9a6220" font-weight="700" text-anchor="middle">08</text>
+<text x="102.0" y="382.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="12.8" fill="#1b241f" font-weight="600" text-anchor="start">晋升闸门</text>
+<text x="316.0" y="381.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.2" fill="#67766d" font-weight="normal" text-anchor="end">human sign-off</text>
+<text x="76.0" y="410.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">3/3 · 稳定率 ≥ 90%</text>
+<text x="76.0" y="428.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">完成态可见 · 无 L3</text>
+<text x="76.0" y="447.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">签字 → 版本 v1</text>
+<text x="76.0" y="511.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.4" fill="#9a6220" font-weight="normal" text-anchor="start">allow / reject</text>
+<line x1="1238" y1="437" x2="1219" y2="437" stroke="#34596e" stroke-width="1.5" marker-end="url(#arS)"/>
+<line x1="943" y1="437" x2="924" y2="437" stroke="#34596e" stroke-width="1.5" marker-end="url(#arS)"/>
+<line x1="648" y1="437" x2="629" y2="437" stroke="#34596e" stroke-width="1.5" marker-end="url(#arS)"/>
+<line x1="353" y1="437" x2="334" y2="437" stroke="#34596e" stroke-width="1.5" marker-end="url(#arS)"/>
+<rect x="340" y="538" width="1170" height="36" rx="5" fill="#f7eddc" stroke="#e6d3b5"/>
+<text x="356.0" y="561.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#5c4527" font-weight="normal" text-anchor="start">记忆是原料，晋升是唯一出口：候选流程必须经过编译、回放和人工签字，才能进入真实账号。</text>
+<line x1="50" y1="596" x2="303" y2="596" stroke="#1b241f" stroke-width="1" stroke-dasharray="6 4" opacity="0.55"/>
+<line x1="327" y1="596" x2="1510" y2="596" stroke="#1b241f" stroke-width="1" stroke-dasharray="6 4" opacity="0.55"/>
+<text x="1510.0" y="590.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.0" fill="#9a6220" font-weight="normal" text-anchor="end">沙箱 ↕ 真实账号</text>
+<line x1="315" y1="522" x2="315" y2="642" stroke="#9a6220" stroke-width="1.8" marker-end="url(#arA)"/>
+<line x1="50" y1="620" x2="303" y2="620" stroke="#d9d3c3"/>
+<line x1="327" y1="620" x2="1510" y2="620" stroke="#d9d3c3"/>
+<rect x="50" y="617" width="44" height="6" fill="#2c6b4c"/>
+<text x="106.0" y="636.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10" fill="#2c6b4c" font-weight="600" text-anchor="start" letter-spacing="1">C</text>
+<text x="130.0" y="636.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="12.4" fill="#1b241f" font-weight="600" text-anchor="start">沉淀执行</text>
+<text x="191.6" y="636.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#67766d" font-weight="normal" text-anchor="start" letter-spacing="1.6">OPERATE</text>
+<text x="1510.0" y="636.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.2" fill="#2c6b4c" font-weight="normal" text-anchor="end">可复现 · 可回滚 · 可审计</text>
+<rect x="60" y="648" width="345" height="150" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="60" y="648" width="3" height="150" rx="1.5" fill="#2c6b4c" opacity="0.85"/>
+<circle cx="84" cy="673" r="9" fill="#fffdf7" stroke="#2c6b4c" stroke-width="1"/>
+<text x="84.0" y="676.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="7.4" fill="#2c6b4c" font-weight="700" text-anchor="middle">09</text>
+<text x="102.0" y="678.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="12.8" fill="#1b241f" font-weight="600" text-anchor="start">流程库</text>
+<text x="391.0" y="677.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.2" fill="#67766d" font-weight="normal" text-anchor="end">flow library</text>
+<text x="76.0" y="706.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">版本化：v1 / v2 / rollback</text>
+<text x="76.0" y="724.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">只读；Operator 只能引用</text>
+<text x="76.0" y="743.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">来源：晋升闸门</text>
+<text x="76.0" y="787.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.4" fill="#2c6b4c" font-weight="normal" text-anchor="start">library</text>
+<rect x="430" y="648" width="345" height="150" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="430" y="648" width="3" height="150" rx="1.5" fill="#2c6b4c" opacity="0.85"/>
+<circle cx="454" cy="673" r="9" fill="#fffdf7" stroke="#2c6b4c" stroke-width="1"/>
+<text x="454.0" y="676.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="7.4" fill="#2c6b4c" font-weight="700" text-anchor="middle">10</text>
+<text x="472.0" y="678.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="12.8" fill="#1b241f" font-weight="600" text-anchor="start">Operator</text>
+<text x="761.0" y="677.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.2" fill="#67766d" font-weight="normal" text-anchor="end">existing Runner</text>
+<text x="446.0" y="706.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">只执行已晋升流程</text>
+<text x="446.0" y="724.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">先记账 → 输入 → 验证</text>
+<text x="446.0" y="743.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">失败 / 未确认 → attention</text>
+<text x="446.0" y="787.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.4" fill="#2c6b4c" font-weight="normal" text-anchor="start">no improvisation</text>
+<rect x="800" y="648" width="345" height="150" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="800" y="648" width="3" height="150" rx="1.5" fill="#2c6b4c" opacity="0.85"/>
+<circle cx="824" cy="673" r="9" fill="#fffdf7" stroke="#2c6b4c" stroke-width="1"/>
+<text x="824.0" y="676.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="7.4" fill="#2c6b4c" font-weight="700" text-anchor="middle">11</text>
+<text x="842.0" y="678.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="12.8" fill="#1b241f" font-weight="600" text-anchor="start">真实账号</text>
+<text x="1131.0" y="677.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.2" fill="#67766d" font-weight="normal" text-anchor="end">production</text>
+<text x="816.0" y="706.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">调度 / 租约 / 截图证据</text>
+<text x="816.0" y="724.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">账号标签必须真实</text>
+<text x="816.0" y="743.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">人工处理未确认</text>
+<text x="816.0" y="787.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.4" fill="#2c6b4c" font-weight="normal" text-anchor="start">guarantees on</text>
+<rect x="1170" y="648" width="345" height="150" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="1170" y="648" width="3" height="150" rx="1.5" fill="#2c6b4c" opacity="0.85"/>
+<circle cx="1194" cy="673" r="9" fill="#fffdf7" stroke="#2c6b4c" stroke-width="1"/>
+<text x="1194.0" y="676.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="7.4" fill="#2c6b4c" font-weight="700" text-anchor="middle">12</text>
+<text x="1212.0" y="678.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="12.8" fill="#1b241f" font-weight="600" text-anchor="start">能力账本</text>
+<text x="1501.0" y="677.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.2" fill="#67766d" font-weight="normal" text-anchor="end">metrics</text>
+<text x="1186.0" y="706.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">任务完成率 / attention 率</text>
+<text x="1186.0" y="724.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">人工干预 / 耗时 / 成本</text>
+<text x="1186.0" y="743.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#43524a" font-weight="normal" text-anchor="start">回流到记忆与流程</text>
+<text x="1186.0" y="787.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.4" fill="#2c6b4c" font-weight="normal" text-anchor="start">→ next promotion</text>
+<line x1="407" y1="723" x2="426" y2="723" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<line x1="777" y1="723" x2="796" y2="723" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<line x1="1147" y1="723" x2="1166" y2="723" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<rect x="60" y="814" width="1450" height="36" rx="5" fill="#e7efe7" stroke="#c9d9ca"/>
+<text x="76.0" y="837.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.0" fill="#2f4238" font-weight="normal" text-anchor="start">生产不即兴：只跑晋升过的流程 · 先记账后输入 · 每步验证 · 不确定即停。</text>
+<text x="1494.0" y="837.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.4" fill="#2c6b4c" font-weight="normal" text-anchor="end">real account</text>
+<text x="60.0" y="890.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="11.0" fill="#1b241f" font-weight="normal" text-anchor="start">探索可以没有逐动作保障，但必须有一次性的爆炸半径；生产可以不聪明，但不能不可复现。</text>
+<text x="1510.0" y="890.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.0" fill="#67766d" font-weight="normal" text-anchor="end">docs/双模式设计.md</text>
+</svg>

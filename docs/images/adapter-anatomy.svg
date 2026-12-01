@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="890" viewBox="0 0 1440 890">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2c6b4c"/></marker>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.85" fill="#cfcaba" opacity="0.55"/></pattern>
+</defs>
+<rect width="1440" height="890" fill="#f6f4ec"/>
+<rect width="1440" height="890" fill="url(#dots)"/>
+<rect x="50" y="30" width="11" height="11" fill="#2c6b4c"/>
+<rect x="65" y="30" width="11" height="11" fill="none" stroke="#2c6b4c" stroke-width="1.4"/>
+<text x="88.0" y="60.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="27" fill="#1b241f" font-weight="700" text-anchor="start">一次选择器求值：从画面到坐标</text>
+<text x="90.0" y="84.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="12" fill="#43524a" font-weight="normal" text-anchor="start">selectors 只回答两件事：在不在、在哪。点击是否成功，由下一步的 expect 再拍一张图判断。</text>
+<text x="1390.0" y="52.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.5" fill="#2c6b4c" font-weight="600" text-anchor="end" letter-spacing="1.6">ADAPTER  ANATOMY</text>
+<text x="1390.0" y="71.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.0" fill="#67766d" font-weight="normal" text-anchor="end">config.py · vision.py · runner.py</text>
+<line x1="50" y1="104" x2="1390" y2="104" stroke="#1b241f" stroke-width="1.1"/>
+<text x="70.0" y="120.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.6" fill="#67766d" font-weight="normal" text-anchor="start">游戏画面（示意）</text>
+<rect x="70" y="128" width="360" height="672" rx="26" fill="#0b100d" stroke="#3d4a3f" stroke-width="1.4"/>
+<text x="94.0" y="150.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8" fill="#9fb0a3" font-weight="normal" text-anchor="start">09:41</text>
+<rect x="400" y="144" width="3" height="8" fill="#6f8074"/>
+<rect x="394" y="144" width="3" height="8" fill="#6f8074"/>
+<rect x="388" y="144" width="3" height="8" fill="#6f8074"/>
+<text x="94.0" y="186.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="14" fill="#f2f6ee" font-weight="600" text-anchor="start">每日任务</text>
+<text x="406.0" y="186.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="14" fill="#7d8e81" font-weight="normal" text-anchor="end">×</text>
+<text x="94.0" y="206.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="8.5" fill="#93a497" font-weight="normal" text-anchor="start">今日 3 项可领取</text>
+<rect x="88" y="232" width="324" height="64" rx="8" fill="#17211a" stroke="#26332b"/>
+<circle cx="112" cy="264" r="12" fill="#223126"/>
+<rect x="104" y="260" width="16" height="8" rx="2" fill="#2c6b4c" opacity="0.75"/>
+<text x="134.0" y="260.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.6" fill="#eef4ea" font-weight="normal" text-anchor="start">建造 1 次</text>
+<text x="134.0" y="277.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="8.2" fill="#8fa093" font-weight="normal" text-anchor="start">奖励 20 合金</text>
+<text x="396.0" y="264.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.0" fill="#c9f24d" font-weight="normal" text-anchor="end">可领取</text>
+<rect x="88" y="304" width="324" height="64" rx="8" fill="#17211a" stroke="#26332b"/>
+<circle cx="112" cy="336" r="12" fill="#223126"/>
+<rect x="104" y="332" width="16" height="8" rx="2" fill="#2c6b4c" opacity="0.75"/>
+<text x="134.0" y="332.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.6" fill="#eef4ea" font-weight="normal" text-anchor="start">训练 1 队</text>
+<text x="134.0" y="349.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="8.2" fill="#8fa093" font-weight="normal" text-anchor="start">奖励 15 晶体</text>
+<text x="396.0" y="336.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.0" fill="#c9f24d" font-weight="normal" text-anchor="end">可领取</text>
+<rect x="88" y="376" width="324" height="64" rx="8" fill="#17211a" stroke="#26332b"/>
+<circle cx="112" cy="408" r="12" fill="#223126"/>
+<rect x="104" y="404" width="16" height="8" rx="2" fill="#2c6b4c" opacity="0.75"/>
+<text x="134.0" y="404.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.6" fill="#eef4ea" font-weight="normal" text-anchor="start">采集 1 次</text>
+<text x="134.0" y="421.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="8.2" fill="#8fa093" font-weight="normal" text-anchor="start">奖励 10 能源</text>
+<text x="396.0" y="408.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.0" fill="#c9f24d" font-weight="normal" text-anchor="end">可领取</text>
+<rect x="88" y="448" width="324" height="46" rx="8" fill="none" stroke="#2c3a30" stroke-dasharray="4 4"/>
+<text x="104.0" y="476.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="8.4" fill="#7f9184" font-weight="normal" text-anchor="start">还有 2 项任务…</text>
+<text x="94.0" y="526.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="8.4" fill="#93a497" font-weight="normal" text-anchor="start">今日进度</text>
+<text x="406.0" y="526.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.4" fill="#c9f24d" font-weight="normal" text-anchor="end">3 / 3</text>
+<rect x="94" y="538" width="312" height="5" rx="2.5" fill="#26332b"/>
+<rect x="94" y="538" width="312" height="5" rx="2.5" fill="#c9f24d"/>
+<text x="94.0" y="566.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="7.6" fill="#7f9184" font-weight="normal" text-anchor="start">一键领取会结算全部已完成任务</text>
+<rect x="88" y="648" width="324" height="124" rx="6" fill="none" stroke="#c9f24d" stroke-width="1.1" stroke-dasharray="5 4" opacity="0.9"/>
+<text x="90.0" y="641.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="7.8" fill="#c9f24d" font-weight="normal" text-anchor="start">roi [0.05, 0.77, 0.95, 0.96]</text>
+<rect x="106" y="686" width="288" height="64" rx="8" fill="#c9f24d"/>
+<text x="250.0" y="724.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="15" fill="#10170f" font-weight="700" text-anchor="middle">一键领取</text>
+<rect x="100" y="680" width="300" height="76" rx="10" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0.92"/>
+<text x="400.0" y="676.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.4" fill="#ffffff" font-weight="normal" text-anchor="end">box</text>
+<text x="250.0" y="788.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.0" fill="#c9f24d" font-weight="normal" text-anchor="middle">box center → tap(540, 1690)</text>
+<text x="500.0" y="150.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="12.6" fill="#1b241f" font-weight="600" text-anchor="start">一次 find() 的求值</text>
+<text x="500.0" y="170.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#67766d" font-weight="normal" text-anchor="start">每一步判定都重新截图，不复用上一帧的坐标</text>
+<line x1="514" y1="196" x2="514" y2="480" stroke="#d9d3c3"/>
+<circle cx="514" cy="202" r="9" fill="#e7efe7" stroke="#2c6b4c" stroke-width="1"/>
+<text x="514.0" y="205.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="7.4" fill="#2c6b4c" font-weight="700" text-anchor="middle">01</text>
+<text x="536.0" y="206.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="11.8" fill="#1b241f" font-weight="600" text-anchor="start">截图 Frame</text>
+<text x="760.0" y="206.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.2" fill="#43524a" font-weight="normal" text-anchor="start">1080 × 1920  PNG</text>
+<circle cx="514" cy="254" r="9" fill="#e7efe7" stroke="#2c6b4c" stroke-width="1"/>
+<text x="514.0" y="257.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="7.4" fill="#2c6b4c" font-weight="700" text-anchor="middle">02</text>
+<text x="536.0" y="258.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="11.8" fill="#1b241f" font-weight="600" text-anchor="start">按 ROI 裁剪</text>
+<text x="760.0" y="258.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.2" fill="#43524a" font-weight="normal" text-anchor="start">[0.05, 0.77, 0.95, 0.96] → 972 × 365</text>
+<circle cx="514" cy="306" r="9" fill="#e7efe7" stroke="#2c6b4c" stroke-width="1"/>
+<text x="514.0" y="309.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="7.4" fill="#2c6b4c" font-weight="700" text-anchor="middle">03</text>
+<text x="536.0" y="310.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="11.8" fill="#1b241f" font-weight="600" text-anchor="start">识别后端</text>
+<circle cx="514" cy="358" r="9" fill="#e7efe7" stroke="#2c6b4c" stroke-width="1"/>
+<text x="514.0" y="361.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="7.4" fill="#2c6b4c" font-weight="700" text-anchor="middle">04</text>
+<text x="536.0" y="362.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="11.8" fill="#1b241f" font-weight="600" text-anchor="start">得到 Match</text>
+<text x="760.0" y="362.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.2" fill="#43524a" font-weight="normal" text-anchor="start">confidence 0.97 · box [0.08, 0.82, 0.92, 0.94]</text>
+<circle cx="514" cy="410" r="9" fill="#e7efe7" stroke="#2c6b4c" stroke-width="1"/>
+<text x="514.0" y="413.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="7.4" fill="#2c6b4c" font-weight="700" text-anchor="middle">05</text>
+<text x="536.0" y="414.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="11.8" fill="#1b241f" font-weight="600" text-anchor="start">阈值闸门</text>
+<text x="760.0" y="414.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.2" fill="#43524a" font-weight="normal" text-anchor="start">0.97 ≥ max(min_confidence 0.90, threshold 0.95)</text>
+<circle cx="514" cy="462" r="9" fill="#e7efe7" stroke="#2c6b4c" stroke-width="1"/>
+<text x="514.0" y="465.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="7.4" fill="#2c6b4c" font-weight="700" text-anchor="middle">06</text>
+<text x="536.0" y="466.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="11.8" fill="#1b241f" font-weight="600" text-anchor="start">算出点击点</text>
+<text x="760.0" y="466.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10.2" fill="#43524a" font-weight="normal" text-anchor="start">center = (540, 1690) → tap</text>
+<rect x="760" y="296" width="60.2" height="20" rx="4" fill="#f2efe5" stroke="#d9d3c3"/>
+<text x="768.0" y="310.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.6" fill="#1b241f" font-weight="normal" text-anchor="start">template</text>
+<rect x="828.24" y="296" width="33.8" height="20" rx="4" fill="#f2efe5" stroke="#d9d3c3"/>
+<text x="836.2" y="310.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.6" fill="#1b241f" font-weight="normal" text-anchor="start">OCR</text>
+<rect x="870.08" y="296" width="33.8" height="20" rx="4" fill="#f2efe5" stroke="#d9d3c3"/>
+<text x="878.1" y="310.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.6" fill="#1b241f" font-weight="normal" text-anchor="start">VLM</text>
+<rect x="500" y="500" width="890" height="64" rx="6" fill="#e7efe7" stroke="#c9d9ca"/>
+<text x="520.0" y="524.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="12" fill="#24422f" font-weight="600" text-anchor="start">selector 只回答：在不在、在哪。</text>
+<text x="520.0" y="548.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.6" fill="#3c5545" font-weight="normal" text-anchor="start">它不判断点击结果——所以 expect 必须写「动作之后才出现的东西」，而不是「动作之前就在的东西」。</text>
+<rect x="500" y="588" width="280" height="120" rx="6" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="500" y="588" width="3" height="120" rx="1.5" fill="#2c6b4c" opacity="0.7"/>
+<text x="514.0" y="612.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="13.5" fill="#1b241f" font-weight="700" text-anchor="start">template</text>
+<text x="766.0" y="611.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.2" fill="#67766d" font-weight="normal" text-anchor="end">OpenCV</text>
+<text x="514.0" y="638.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#43524a" font-weight="normal" text-anchor="start">灰度多尺度平方差</text>
+<text x="514.0" y="656.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#43524a" font-weight="normal" text-anchor="start">适合图标、固定按钮</text>
+<text x="514.0" y="690.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.6" fill="#2c6b4c" font-weight="normal" text-anchor="start">需要模板图</text>
+<rect x="800" y="588" width="280" height="120" rx="6" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="800" y="588" width="3" height="120" rx="1.5" fill="#2c6b4c" opacity="0.7"/>
+<text x="814.0" y="612.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="13.5" fill="#1b241f" font-weight="700" text-anchor="start">OCR</text>
+<text x="1066.0" y="611.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.2" fill="#67766d" font-weight="normal" text-anchor="end">Tesseract</text>
+<text x="814.0" y="638.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#43524a" font-weight="normal" text-anchor="start">文字，连续词匹配</text>
+<text x="814.0" y="656.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#43524a" font-weight="normal" text-anchor="start">适合文字按钮、状态</text>
+<text x="814.0" y="690.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.6" fill="#2c6b4c" font-weight="normal" text-anchor="start">需要 chi_sim 等语言包</text>
+<rect x="1100" y="588" width="280" height="120" rx="6" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="1100" y="588" width="3" height="120" rx="1.5" fill="#2c6b4c" opacity="0.7"/>
+<text x="1114.0" y="612.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="13.5" fill="#1b241f" font-weight="700" text-anchor="start">VLM</text>
+<text x="1366.0" y="611.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.2" fill="#67766d" font-weight="normal" text-anchor="end">Chat Completions</text>
+<text x="1114.0" y="638.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#43524a" font-weight="normal" text-anchor="start">语义定位，返回 box</text>
+<text x="1114.0" y="656.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="9.4" fill="#43524a" font-weight="normal" text-anchor="start">适合复杂界面 / 状态</text>
+<text x="1114.0" y="690.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.6" fill="#2c6b4c" font-weight="normal" text-anchor="start">需要模型 API</text>
+<rect x="70" y="812" width="1320" height="50" rx="6" fill="#eef3e9" stroke="#cddcc9"/>
+<text x="90.0" y="843.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif' font-size="10.6" fill="#2f4238" font-weight="normal" text-anchor="start">推荐顺序：先证明「能看到」，再证明「能到达」，最后才做「有副作用的动作」。</text>
+<text x="1370.0" y="843.0" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="8.6" fill="#67766d" font-weight="normal" text-anchor="end">docs/游戏适配器编写指南.md</text>
+</svg>

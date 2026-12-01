@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="960" viewBox="0 0 1200 960">
+<defs>
+  <marker id="arG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2c6b4c"/></marker>
+  <marker id="arA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9a6220"/></marker>
+  <marker id="arS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#34596e"/></marker>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.85" fill="#cfcaba" opacity="0.55"/></pattern>
+</defs>
+<rect width="1200" height="960" fill="#f6f4ec"/>
+<rect width="1200" height="960" fill="url(#dots)"/>
+
+<rect x="48" y="30" width="12" height="12" fill="#2c6b4c"/>
+<rect x="64" y="30" width="12" height="12" fill="none" stroke="#2c6b4c" stroke-width="1.5"/>
+<text x="88" y="59" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="25" fill="#1b241f" font-weight="700">Deterministic Task Execution Closed Loop</text>
+<text x="88" y="83" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#43524a">Runner.run(): Observe → Guard → Act → Verify · Stop on uncertainty with full screenshot evidence</text>
+<text x="1152" y="49" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.5" fill="#2c6b4c" font-weight="700" text-anchor="end" letter-spacing="1.5">EXECUTION FLOW</text>
+<text x="1152" y="67" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#67766d" text-anchor="end">v0.2.0 · runner.py / store.py / vision.py</text>
+<text x="1152" y="85" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="9.5" fill="#67766d" text-anchor="end">Green = Main Path · Amber = Exception · Blue = Operator Resolution</text>
+<line x1="48" y1="102" x2="1152" y2="102" stroke="#1b241f" stroke-width="1.2"/>
+
+<rect x="700" y="128" width="452" height="62" rx="7" fill="#e8eef1" stroke="#d9d3c3"/>
+<rect x="700" y="128" width="3.5" height="62" rx="1.5" fill="#34596e" opacity="0.92"/>
+<text x="715" y="151" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">Trigger Execution</text>
+<text x="715" y="171.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Web: Session.start(tasks, scheduled) · CLI: slg-agent run / serve</text>
+<line x1="700" y1="159" x2="644" y2="159" stroke="#34596e" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arS)"/>
+<rect x="48" y="128" width="592" height="60" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="48" y="128" width="3.5" height="60" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="63" y="151" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">1. Select Tasks &amp; Expand Dependencies</text>
+<text x="63" y="171.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">select_tasks(): --tasks or plan_tasks skill; auto-includes depends_on in manifest order</text>
+<line x1="344" y1="188" x2="344" y2="200" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<rect x="48" y="202" width="592" height="60" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="48" y="202" width="3.5" height="60" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="63" y="225" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">2. Validate Risk Policy</text>
+<text x="63" y="245.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Every step.risk must be inside policy.allowed_risks; otherwise reject before touching device</text>
+<line x1="344" y1="262" x2="344" y2="274" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<rect x="48" y="276" width="592" height="60" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="48" y="276" width="3.5" height="60" rx="1.5" fill="#9a6220" opacity="0.92"/>
+<text x="63" y="299" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">3. Check Unresolved History</text>
+<text x="63" y="319.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">store.unresolved(): Any prior attention or cross-window pending action blocks new runs</text>
+<line x1="344" y1="336" x2="344" y2="348" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<rect x="48" y="350" width="592" height="60" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="48" y="350" width="3.5" height="60" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="63" y="373" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">4. Acquire Dual Leases &amp; Claim Window</text>
+<text x="63" y="393.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">lock(device) + lock(account) + claim(daily/interval window); completed returns already_complete</text>
+<line x1="344" y1="410" x2="344" y2="422" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<line x1="640" y1="306" x2="698" y2="306" stroke="#9a6220" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arA)"/>
+<rect x="700" y="276" width="452" height="60" rx="7" fill="#f6ead5" stroke="#d9d3c3"/>
+<rect x="700" y="276" width="3.5" height="60" rx="1.5" fill="#9a6220" opacity="0.92"/>
+<text x="715" y="299" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">Return attention Immediately</text>
+<text x="715" y="319.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Never touch device while unresolved history exists; resolve first</text>
+<rect x="48" y="424" width="592" height="252" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="48" y="424" width="592" height="34" rx="7" fill="#e7efe7"/>
+<rect x="48" y="448" width="592" height="10" fill="#e7efe7"/>
+<text x="64" y="446" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12" fill="#24422f" font-weight="700">5. Execute Each Step Sequentially</text>
+<text x="624" y="446" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#2c6b4c" text-anchor="end">Per-task ONNX · Bounded actions</text>
+<rect x="64" y="468" width="560" height="40" rx="4" fill="#f7f4e9" stroke="#e5e0d1"/>
+<text x="78" y="492" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10" fill="#2c6b4c" font-weight="700">01</text>
+<text x="106" y="492" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="11" fill="#1b241f" font-weight="600">Capture &amp; Blocker Check</text>
+<text x="610" y="492" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="9.5" fill="#67766d" text-anchor="end">Hit blocked_selectors → attention</text>
+<rect x="64" y="516" width="560" height="40" rx="4" fill="#f7f4e9" stroke="#e5e0d1"/>
+<text x="78" y="540" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10" fill="#2c6b4c" font-weight="700">02</text>
+<text x="106" y="540" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="11" fill="#1b241f" font-weight="600">Is expect Already Satisfied?</text>
+<text x="610" y="540" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="9.5" fill="#67766d" text-anchor="end">Yes → skip input &amp; verify old pending</text>
+<rect x="64" y="564" width="560" height="40" rx="4" fill="#f7f4e9" stroke="#e5e0d1"/>
+<text x="78" y="588" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10" fill="#2c6b4c" font-weight="700">03</text>
+<text x="106" y="588" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="11" fill="#1b241f" font-weight="600">Locate target Selector</text>
+<text x="610" y="588" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="9.5" fill="#67766d" text-anchor="end">Optional miss skips; never reuse stale coords</text>
+<rect x="64" y="612" width="560" height="40" rx="4" fill="#f7f4e9" stroke="#e5e0d1"/>
+<text x="78" y="636" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="10" fill="#2c6b4c" font-weight="700">04</text>
+<text x="106" y="636" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="11" fill="#1b241f" font-weight="600">Write pending → Act → Poll expect</text>
+<text x="610" y="636" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="9.5" fill="#67766d" text-anchor="end">Mark verified only on fresh screen evidence</text>
+<path d="M640 584 L698 584" stroke="#9a6220" stroke-width="1.6" marker-end="url(#arA)"/>
+<rect x="700" y="480" width="452" height="74" rx="7" fill="#f6ead5" stroke="#d9d3c3"/>
+<rect x="700" y="480" width="3.5" height="74" rx="1.5" fill="#9a6220" opacity="0.92"/>
+<text x="715" y="503" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">Input Sent, but expect Unconfirmed</text>
+<text x="715" y="523.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Timeout / target miss / transport error · Branch on replay_safe:</text>
+<line x1="808" y1="554" x2="808" y2="594" stroke="#9a6220" stroke-width="1.5" marker-end="url(#arA)"/>
+<line x1="1044" y1="554" x2="1044" y2="594" stroke="#9a6220" stroke-width="1.5" marker-end="url(#arA)"/>
+<text x="796" y="578" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#9a6220" text-anchor="end">false</text>
+<text x="1056" y="578" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9" fill="#9a6220">true</text>
+<rect x="700" y="596" width="218" height="80" rx="7" fill="#f6ead5" stroke="#d9d3c3"/>
+<rect x="700" y="596" width="3.5" height="80" rx="1.5" fill="#9a6220" opacity="0.92"/>
+<text x="715" y="619" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">attention</text>
+<text x="715" y="639.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Possible side-effect:</text>
+<text x="715" y="655.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">forbid auto-replay, halt</text>
+<rect x="934" y="596" width="218" height="80" rx="7" fill="#f6ead5" stroke="#d9d3c3"/>
+<rect x="934" y="596" width="3.5" height="80" rx="1.5" fill="#9a6220" opacity="0.92"/>
+<text x="949" y="619" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">failed</text>
+<text x="949" y="639.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Safe to retry within</text>
+<text x="949" y="655.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">max_attempts or next poll</text>
+<line x1="808" y1="676" x2="808" y2="714" stroke="#34596e" stroke-width="1.5" marker-end="url(#arS)"/>
+<line x1="1044" y1="676" x2="1044" y2="714" stroke="#34596e" stroke-width="1.5" marker-end="url(#arS)"/>
+<rect x="700" y="716" width="452" height="134" rx="7" fill="#e8eef1" stroke="#d9d3c3"/>
+<rect x="700" y="716" width="3.5" height="134" rx="1.5" fill="#34596e" opacity="0.92"/>
+<text x="715" y="739" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">Operator Resolution · Workbench / CLI</text>
+<text x="715" y="759.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">retry: keep action record and re-verify on device screen</text>
+<text x="715" y="775.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">resolve complete: operator confirms task succeeded in-game</text>
+<text x="715" y="792.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">resolve failed: confirmed unapplied, unlock retry next run</text>
+<text x="715" y="808.5" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Full audit note &amp; reviewer stored in SQLite events table</text>
+<line x1="344" y1="676" x2="344" y2="690" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<rect x="48" y="692" width="592" height="54" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="48" y="692" width="3.5" height="54" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="63" y="715" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">6. Verify Final Condition (final)</text>
+<text x="63" y="735.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Must prove goal completion on live screen; never assume from sent input</text>
+<line x1="344" y1="746" x2="344" y2="754" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<rect x="48" y="756" width="592" height="54" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="48" y="756" width="3.5" height="54" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="63" y="779" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">7. Commit Ledger, Screenshot &amp; Event</text>
+<text x="63" y="799.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">finish(complete) · task_complete event · screenshots/&lt;owner&gt;/&lt;task&gt;.png</text>
+<line x1="344" y1="810" x2="344" y2="818" stroke="#2c6b4c" stroke-width="1.5" marker-end="url(#arG)"/>
+<rect x="48" y="820" width="592" height="54" rx="7" fill="#fffdf7" stroke="#d9d3c3"/>
+<rect x="48" y="820" width="3.5" height="54" rx="1.5" fill="#2c6b4c" opacity="0.92"/>
+<text x="63" y="843" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="12.2" fill="#1b241f" font-weight="700">8. finally: Release Dual Leases</text>
+<text x="63" y="863.0" font-family='"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Inter","Helvetica Neue",sans-serif' font-size="10.2" fill="#43524a">Always release device &amp; account locks on success, failure, or attention</text>
+<rect x="48" y="892" width="1104" height="44" rx="6" fill="#eef4ec" stroke="#c7d5c3"/>
+<text x="66" y="918" font-family='"SF Mono","JetBrains Mono","Menlo","Consolas",monospace' font-size="9.5" fill="#24422f">Idempotency: complete → already_complete · pending → verified / resolved_by_operator · Unverified pending is NEVER auto-replayed</text>
+</svg>

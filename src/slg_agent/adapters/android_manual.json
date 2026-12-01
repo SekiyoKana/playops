@@ -1,0 +1,12 @@
+{
+  "tasks": [],
+  "game": {
+    "id": "android_manual",
+    "package": "com.android.settings",
+    "platform": "android",
+    "manual_only": true
+  },
+  "selectors": {},
+  "policy": {},
+  "runtime": {}
+}

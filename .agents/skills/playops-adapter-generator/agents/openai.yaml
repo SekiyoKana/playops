@@ -1,0 +1,4 @@
+interface:
+  display_name: "PlayOps 游戏适配器生成"
+  short_description: "根据真实游戏界面生成并验证 PlayOps TOML 适配器配置"
+  default_prompt: "使用 $playops-adapter-generator，根据提供的包名和界面证据生成可校验的游戏适配器。"

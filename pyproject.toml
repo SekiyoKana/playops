@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slg-agent"
+version = "0.2.0"
+description = "Android SLG daily-task automation with visual adapters and durable scheduling"
+requires-python = ">=3.11"
+dependencies = ["Pillow>=10,<13", "fastapi>=0.115,<1", "uvicorn>=0.32,<1", "filelock>=3.16,<4", "grpcio>=1.62,<2", "protobuf>=5,<8", "websockets>=13,<16", "qrcode[pil]>=7,<9", "python-multipart>=0.0.20,<1"]
+
+[project.optional-dependencies]
+vision = ["opencv-python-headless>=4.9,<5", "numpy>=1.26,<3", "onnxruntime>=1.20,<2"]
+training = ["ultralytics>=8.3,<9", "onnx>=1.16,<2"]
+test = ["httpx>=0.27,<1"]
+ios = ["fb-idb>=1.1,<2; sys_platform == 'darwin'"]
+
+[project.scripts]
+slg-agent = "slg_agent.cli:main"
+slg-workbench = "slg_agent.web:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+slg_agent = ["static/*", "adapters/*.json", "assets/*.apk", "vendor/adb/*", "vendor/emulator/*", "vendor/scrcpy/*"]
+

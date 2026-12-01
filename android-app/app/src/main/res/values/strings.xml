@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PLAYOPS Link</string>
+    <string name="accessibility_label">PLAYOPS Link 无障碍控制</string>
+    <string name="accessibility_description">允许 PLAYOPS 工作台执行点击、滑动、返回、截图，并读取前台应用包名。仅在你信任的局域网工作台中使用。</string>
+</resources>

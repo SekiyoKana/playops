@@ -1,0 +1,226 @@
+{
+  "version": "37.0.1",
+  "source": "https://dl.google.com/android/repository/repository2-1.xml",
+  "hosts": {
+    "linux": {
+      "archive": "platform-tools_r37.0.1-linux.zip",
+      "url": "https://dl.google.com/android/repository/platform-tools_r37.0.1-linux.zip",
+      "size": 9054187,
+      "sha1": "477254aa5f903c15cf51001717bdf347fb6b53e0",
+      "sha256": "d230f13842f60f782a8645f9c813f8f845bf36089ea7289f28c48f17979313f1",
+      "executable": "platform-tools/adb",
+      "files": {
+        "platform-tools/NOTICE.txt": {
+          "sha256": "c29da8f704720fa1d3d802b834b86d9c023f20ae2596a8f2a4e17ed5490b17ae",
+          "size": 1175837,
+          "mode": 420
+        },
+        "platform-tools/adb": {
+          "sha256": "a902be8f45c6c62e76c9efaf6947a0fa747c9cabd89a2ac8e0d16ecb30b3ed01",
+          "size": 10642368,
+          "mode": 493
+        },
+        "platform-tools/etc1tool": {
+          "sha256": "1057739318002324f12e468fe22bc0a0533f3ca3428b4b7dc79855a3053428b9",
+          "size": 302096,
+          "mode": 493
+        },
+        "platform-tools/fastboot": {
+          "sha256": "a686e2c7e8dc9cf4cba0cb8a2eef05f7b2bd682c925abd032fe203215d80b618",
+          "size": 3333552,
+          "mode": 493
+        },
+        "platform-tools/hprof-conv": {
+          "sha256": "f0b41063a4420667d52689cf7739899a23d5a88653037be12d9106023f670e02",
+          "size": 13632,
+          "mode": 493
+        },
+        "platform-tools/lib64/libc++.so": {
+          "sha256": "6cb165d671ced6a719b153b72e5d1b0a9cfd488badccc92d0aee55eda294f8ff",
+          "size": 1533896,
+          "mode": 493
+        },
+        "platform-tools/make_f2fs": {
+          "sha256": "16d06d185b62c7401e1b1468c1b7830c35f18f1cd78be21333cf340c1fe78a4c",
+          "size": 284120,
+          "mode": 493
+        },
+        "platform-tools/make_f2fs_casefold": {
+          "sha256": "ddf5bdad689a9af9314865868e0fe9310b52f8dc0369ee3f01b8ffbb3b89a90f",
+          "size": 284104,
+          "mode": 493
+        },
+        "platform-tools/mke2fs": {
+          "sha256": "78d622cb0bf46409e2c040b729bcbda9f986e162cfd1fe8f98dd2b4efeac6ee9",
+          "size": 1008464,
+          "mode": 493
+        },
+        "platform-tools/mke2fs.conf": {
+          "sha256": "ad58a58dcdd24d85055814ca9cac67db89d4e67c434e96774bdce0d0a007d067",
+          "size": 1157,
+          "mode": 420
+        },
+        "platform-tools/source.properties": {
+          "sha256": "2dccd788c0234d8cf7f7457377e57f57527a86a629c6ed54feb8af0f549dac38",
+          "size": 38,
+          "mode": 420
+        },
+        "platform-tools/sqlite3": {
+          "sha256": "2e903ef0a08117c6c25016732047ee9905123cf235e10ff36a99e57c5ccc4496",
+          "size": 3618896,
+          "mode": 493
+        }
+      }
+    },
+    "darwin": {
+      "archive": "platform-tools_r37.0.1-darwin.zip",
+      "url": "https://dl.google.com/android/repository/platform-tools_r37.0.1-darwin.zip",
+      "size": 16110554,
+      "sha1": "6ae73f4de6452dc57e62ec02b68eed92a4c21661",
+      "sha256": "ee39ad5967e95c2a07f04dbcbde96b1a0c916ba376096db5d2f498b7727a5d1d",
+      "executable": "platform-tools/adb",
+      "files": {
+        "platform-tools/mke2fs": {
+          "sha256": "29a460f471bdf5cb1c0666bc3ad8e0a1b02788a04e0865a6068aeddc0065afd0",
+          "size": 1815872,
+          "mode": 493
+        },
+        "platform-tools/lib64/libc++.dylib": {
+          "sha256": "861dfb2d769b81267c118cb061aab1b2637686363a2ecf162411774fa6a37faf",
+          "size": 2662912,
+          "mode": 493
+        },
+        "platform-tools/make_f2fs_casefold": {
+          "sha256": "4dd12ddde8c4758b056442bf3b3541b5e1cf7b6cef19167e7c369de1ed85505c",
+          "size": 595376,
+          "mode": 493
+        },
+        "platform-tools/source.properties": {
+          "sha256": "2dccd788c0234d8cf7f7457377e57f57527a86a629c6ed54feb8af0f549dac38",
+          "size": 38,
+          "mode": 420
+        },
+        "platform-tools/mke2fs.conf": {
+          "sha256": "ad58a58dcdd24d85055814ca9cac67db89d4e67c434e96774bdce0d0a007d067",
+          "size": 1157,
+          "mode": 420
+        },
+        "platform-tools/adb": {
+          "sha256": "1811e253b21b12cbfda7201ebaf86c10e7ddcb5c606a7a81f7c82b4c429c2d3b",
+          "size": 18844128,
+          "mode": 493
+        },
+        "platform-tools/etc1tool": {
+          "sha256": "5f4dae606453a82c696737620ba94f933b49cfce845565c2a1ee3c76f7dbb747",
+          "size": 669952,
+          "mode": 493
+        },
+        "platform-tools/fastboot": {
+          "sha256": "c97aa28970ba9a46023a8ca52a78dd6547c2c1c4133f9715d4fe551e1dfae152",
+          "size": 5736048,
+          "mode": 493
+        },
+        "platform-tools/make_f2fs": {
+          "sha256": "5a8db8fdd99910931bcdc8ac1184603c05f51efe982a4e3b8940b803a5a60814",
+          "size": 595360,
+          "mode": 493
+        },
+        "platform-tools/sqlite3": {
+          "sha256": "c98030f9ec5cc6c1c193fa8c5bdc156d7404309d63d194a085e655f46819651e",
+          "size": 6606368,
+          "mode": 493
+        },
+        "platform-tools/hprof-conv": {
+          "sha256": "7be7f34fead2d5a3a4f9e4d88589e20a516427ad1913f341a452498e037c6b04",
+          "size": 134624,
+          "mode": 493
+        },
+        "platform-tools/NOTICE.txt": {
+          "sha256": "356cc66516060e4da6bdc53e6f0bbb8e8101673f326b73c68d535eddd04dd7b1",
+          "size": 1152421,
+          "mode": 420
+        }
+      }
+    },
+    "windows": {
+      "archive": "platform-tools_r37.0.1-win.zip",
+      "url": "https://dl.google.com/android/repository/platform-tools_r37.0.1-win.zip",
+      "size": 8044989,
+      "sha1": "e03e78b1d80b396f1c3358e31251cb31740e1110",
+      "sha256": "45f4d63113e895ebde0c90f194099a4676b6ac653bd28d54314a9e022bbc1a99",
+      "executable": "platform-tools/adb.exe",
+      "files": {
+        "platform-tools/adb.exe": {
+          "sha256": "b4a6b455702684652cccf7b46258b29e653538904359a58fd4931cf3ef286b3f",
+          "size": 8273560,
+          "mode": 511
+        },
+        "platform-tools/AdbWinApi.dll": {
+          "sha256": "c1d653030b4bde65d3e07e4d0b0979e17be56df1436cdd15528630f27808050d",
+          "size": 108184,
+          "mode": 438
+        },
+        "platform-tools/AdbWinUsbApi.dll": {
+          "sha256": "0710e894d9b40f71a670c13c694079d564c92c1279da382cfe4850983aaebe1b",
+          "size": 73368,
+          "mode": 438
+        },
+        "platform-tools/etc1tool.exe": {
+          "sha256": "ee9bb89bb770badcfeb12bb9a3c4095682fb2ea0105487f9f16e440c582064a3",
+          "size": 451224,
+          "mode": 511
+        },
+        "platform-tools/fastboot.exe": {
+          "sha256": "b2d9cbff4ce9ae7eb448cfc831bafc867935f50f5be38f8f81057fd7eb3b8d86",
+          "size": 2429080,
+          "mode": 511
+        },
+        "platform-tools/hprof-conv.exe": {
+          "sha256": "70cfef266dd9d94922679be159901cec3218561be946347e6e4a7577fc81dede",
+          "size": 52888,
+          "mode": 511
+        },
+        "platform-tools/libwinpthread-1.dll": {
+          "sha256": "f2044c755e39efc5d47f47c5a942178dd6d79dc8945bb182dc8753d10e2a4269",
+          "size": 243016,
+          "mode": 438
+        },
+        "platform-tools/make_f2fs.exe": {
+          "sha256": "a1d8e18474636972e4ebaf2617ac17c880e76642fad7fa3e51ae5cd3c1fe5d17",
+          "size": 473752,
+          "mode": 511
+        },
+        "platform-tools/make_f2fs_casefold.exe": {
+          "sha256": "9ac076516c2a1f620df24e148660becf3e7d4102b46ddda66970d35c59db2962",
+          "size": 473752,
+          "mode": 511
+        },
+        "platform-tools/mke2fs.conf": {
+          "sha256": "ad58a58dcdd24d85055814ca9cac67db89d4e67c434e96774bdce0d0a007d067",
+          "size": 1157,
+          "mode": 438
+        },
+        "platform-tools/mke2fs.exe": {
+          "sha256": "308304852b1f1a1449e9d9115332ab908b8a54b99f460ed1df5d109decef5be7",
+          "size": 763544,
+          "mode": 511
+        },
+        "platform-tools/NOTICE.txt": {
+          "sha256": "38ec8c6f5b7799c223ffeab1f9e81c2d5fc67b5e56d6424f649630ca1ee1a811",
+          "size": 1154131,
+          "mode": 438
+        },
+        "platform-tools/source.properties": {
+          "sha256": "2dccd788c0234d8cf7f7457377e57f57527a86a629c6ed54feb8af0f549dac38",
+          "size": 38,
+          "mode": 438
+        },
+        "platform-tools/sqlite3.exe": {
+          "sha256": "234d9e6c475c6e9ba07498a1ad96a6a32840fbfdc74e50277e1a94cbac48abdc",
+          "size": 3031704,
+          "mode": 511
+        }
+      }
+    }
+  }
+}

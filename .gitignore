@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# 本地运行数据（设备、截图、记忆、密钥都在这里）
+runtime/
+.env
+
+# Android 构建产物
+android-app/.gradle/
+android-app/.kotlin/
+android-app/build/
+android-app/app/build/
+android-app/build-output/
+android-app/local.properties
+android-app/.kotlin/sessions/
+
+# 编辑器与系统
+.DS_Store
+.idea/
+*.iml
+*.log

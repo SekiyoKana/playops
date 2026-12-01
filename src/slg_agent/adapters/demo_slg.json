@@ -1,0 +1,332 @@
+{
+  "game": {
+    "id": "demo_slg",
+    "package": "com.example.slg",
+    "timezone": "Asia/Shanghai",
+    "reset_hour": 4
+  },
+  "policy": {
+    "allowed_risks": [
+      "navigation",
+      "reward",
+      "alliance_help",
+      "construction",
+      "training",
+      "gather"
+    ],
+    "min_confidence": 0.85
+  },
+  "runtime": {
+    "lease_seconds": 120,
+    "poll_seconds": 0.05,
+    "max_actions_per_task": 20
+  },
+  "selectors": {
+    "city": {
+      "kind": "demo",
+      "box": [
+        0.02,
+        0.02,
+        0.98,
+        0.12
+      ]
+    },
+    "daily": {
+      "kind": "demo",
+      "box": [
+        0.02,
+        0.02,
+        0.98,
+        0.12
+      ]
+    },
+    "alliance": {
+      "kind": "demo",
+      "box": [
+        0.02,
+        0.02,
+        0.98,
+        0.12
+      ]
+    },
+    "queues": {
+      "kind": "demo",
+      "box": [
+        0.02,
+        0.02,
+        0.98,
+        0.12
+      ]
+    },
+    "world": {
+      "kind": "demo",
+      "box": [
+        0.02,
+        0.02,
+        0.98,
+        0.12
+      ]
+    },
+    "daily_tab": {
+      "kind": "demo",
+      "box": [
+        0.05,
+        0.18,
+        0.45,
+        0.29
+      ]
+    },
+    "alliance_tab": {
+      "kind": "demo",
+      "box": [
+        0.55,
+        0.18,
+        0.95,
+        0.29
+      ]
+    },
+    "queues_tab": {
+      "kind": "demo",
+      "box": [
+        0.05,
+        0.34,
+        0.45,
+        0.45
+      ]
+    },
+    "world_tab": {
+      "kind": "demo",
+      "box": [
+        0.55,
+        0.34,
+        0.95,
+        0.45
+      ]
+    },
+    "claim": {
+      "kind": "demo",
+      "box": [
+        0.15,
+        0.58,
+        0.85,
+        0.68
+      ]
+    },
+    "help": {
+      "kind": "demo",
+      "box": [
+        0.15,
+        0.58,
+        0.85,
+        0.68
+      ]
+    },
+    "build": {
+      "kind": "demo",
+      "box": [
+        0.15,
+        0.5,
+        0.85,
+        0.59
+      ]
+    },
+    "train": {
+      "kind": "demo",
+      "box": [
+        0.15,
+        0.65,
+        0.85,
+        0.74
+      ]
+    },
+    "gather": {
+      "kind": "demo",
+      "box": [
+        0.15,
+        0.58,
+        0.85,
+        0.68
+      ]
+    },
+    "daily_done": {
+      "kind": "demo",
+      "box": [
+        0.15,
+        0.78,
+        0.85,
+        0.86
+      ]
+    },
+    "help_done": {
+      "kind": "demo",
+      "box": [
+        0.15,
+        0.78,
+        0.85,
+        0.86
+      ]
+    },
+    "build_busy": {
+      "kind": "demo",
+      "box": [
+        0.15,
+        0.5,
+        0.85,
+        0.59
+      ]
+    },
+    "train_busy": {
+      "kind": "demo",
+      "box": [
+        0.15,
+        0.65,
+        0.85,
+        0.74
+      ]
+    },
+    "march_busy": {
+      "kind": "demo",
+      "box": [
+        0.15,
+        0.78,
+        0.85,
+        0.86
+      ]
+    },
+    "queues_busy": {
+      "kind": "all",
+      "selectors": [
+        "build_busy",
+        "train_busy"
+      ]
+    }
+  },
+  "tasks": [
+    {
+      "id": "daily_rewards",
+      "description": "领取已完成的每日任务奖励",
+      "schedule": "daily",
+      "final": "daily_done",
+      "steps": [
+        {
+          "id": "home",
+          "action": "launch",
+          "expect": "city",
+          "replay_safe": true
+        },
+        {
+          "id": "open_daily",
+          "action": "tap",
+          "target": "daily_tab",
+          "expect": "daily",
+          "risk": "navigation",
+          "replay_safe": true
+        },
+        {
+          "id": "claim_rewards",
+          "action": "tap",
+          "target": "claim",
+          "expect": "daily_done",
+          "risk": "reward"
+        }
+      ]
+    },
+    {
+      "id": "alliance_help",
+      "description": "执行联盟帮助",
+      "schedule": "interval",
+      "interval_seconds": 1800,
+      "final": "help_done",
+      "steps": [
+        {
+          "id": "home",
+          "action": "launch",
+          "expect": "city",
+          "replay_safe": true
+        },
+        {
+          "id": "open_alliance",
+          "action": "tap",
+          "target": "alliance_tab",
+          "expect": "alliance",
+          "risk": "navigation",
+          "replay_safe": true
+        },
+        {
+          "id": "help_members",
+          "action": "tap",
+          "target": "help",
+          "expect": "help_done",
+          "risk": "alliance_help"
+        }
+      ]
+    },
+    {
+      "id": "city_queues",
+      "description": "空闲时提交一次建造和训练，确认队列正在运行",
+      "schedule": "interval",
+      "interval_seconds": 3600,
+      "final": "queues_busy",
+      "steps": [
+        {
+          "id": "home",
+          "action": "launch",
+          "expect": "city",
+          "replay_safe": true
+        },
+        {
+          "id": "open_queues",
+          "action": "tap",
+          "target": "queues_tab",
+          "expect": "queues",
+          "risk": "navigation",
+          "replay_safe": true
+        },
+        {
+          "id": "start_build",
+          "action": "tap",
+          "target": "build",
+          "expect": "build_busy",
+          "risk": "construction"
+        },
+        {
+          "id": "start_training",
+          "action": "tap",
+          "target": "train",
+          "expect": "train_busy",
+          "risk": "training"
+        }
+      ]
+    },
+    {
+      "id": "resource_gather",
+      "description": "空闲时派出一支采集队伍，确认行军状态",
+      "schedule": "interval",
+      "interval_seconds": 3600,
+      "final": "march_busy",
+      "steps": [
+        {
+          "id": "home",
+          "action": "launch",
+          "expect": "city",
+          "replay_safe": true
+        },
+        {
+          "id": "open_world",
+          "action": "tap",
+          "target": "world_tab",
+          "expect": "world",
+          "risk": "navigation",
+          "replay_safe": true
+        },
+        {
+          "id": "dispatch_gather",
+          "action": "tap",
+          "target": "gather",
+          "expect": "march_busy",
+          "risk": "gather"
+        }
+      ]
+    }
+  ]
+}
